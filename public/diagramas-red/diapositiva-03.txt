@@ -1,0 +1,57 @@
+Diagrama de red · Fase 1.2 Diseño técnico aprobado
+Método de diagramación por precedencia · 18 actividades · nodos = actividades, flechas = relaciones lógicas
+Leyenda
+FS (final a inicio, por defecto)
+SS (inicio a inicio)
+FF (final a final)
+Actividad de otra fase
+n d = retraso en días hábiles
+SS
+A1.2.1.1
+Recorrer almacén, taller y
+ tienda
+A1.2.1.2
+Registrar equipos y puntos de
+ conexión
+A1.2.1.3
+Evaluar cobertura y tomar
+ fotos
+A1.2.1.4
+Elaborar plano e informe y
+ aprobar
+A1.2.2.1
+Medir velocidad y estabilidad
+ de Internet
+A1.2.2.2
+Probar calidad del enlace
+A1.2.2.3
+Documentar resultados y
+ capacidad
+A1.2.3.1
+Entrevistar a almacén y ventas
+A1.2.3.2
+Listar los puestos operativos
+A1.2.3.3
+Validar la lista con gerencia
+A1.2.4.1
+Dimensionar puntos cableados y
+ Wi-Fi
+A1.2.4.2
+Definir equipos de red y UPS
+A1.2.4.3
+Dibujar plano y listar
+ materiales
+A1.2.4.4
+Aprobar el diseño
+A1.2.5.1
+Definir criterios de
+comparación cloud
+A1.2.5.2
+Evaluar servicios candidatos
+A1.2.5.3
+Verificar mecanismo SUNAT
+A1.2.5.4
+Elegir el servicio y aprobar
+A1.1.1.4
+Obtener la firma de gerencia
+Predecesoras de otras fases

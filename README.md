@@ -68,6 +68,21 @@ node --test scripts/project-costs.test.mjs
 - Cada gráfico referencia su elaboración en ProjectLibre y la [carpeta de Google Drive con los archivos del proyecto](https://drive.google.com/drive/folders/1jEmmyDrWjCymvd98q0-Bu_jQ4eC5yn3S?usp=drive_link).
 - Los títulos, descripciones, dimensiones y la referencia están en `app/data/project-schedule.json`. Las diferencias de fechas de las fases 1.5 y 1.6 se indican junto a la vista general.
 
+**Diagramas de red del proyecto — documento EDT:**
+
+- Sección con acceso lateral a las nueve páginas de `public/Diagramas_de_red_EDT_Inversiones_Guido.pdf`: vista general y fases 1.1 a 1.8, con 120 actividades propias en total.
+- Cada diapositiva se conserva como PNG, PDF individual y texto UTF-8 en `public/diagramas-red/`, con apertura ampliada y descarga. El PDF original permanece intacto y se puede descargar completo.
+- Análisis por lámina, explicación de FS/SS/FF, desfases FS+5d y SS+2d, actividades de otras fases y enlaces al Gantt. Los comentarios interpretativos se distinguen del contenido extraído.
+- `app/data/network-diagrams.json` contiene el análisis editorial. `app/data/network-diagram-assets.json` registra las dimensiones, los archivos, el hash del original y las actividades extraídas.
+
+Para volver a exportar las páginas tras actualizar el PDF, usar Python con `pypdf` y Poppler (`pdftoppm`) disponibles:
+
+```bash
+python scripts/export-network-diagrams.py
+```
+
+El script verifica el número de actividades de cada fase frente al encabezado del PDF. Después de exportar, revisar visualmente todas las páginas y actualizar el análisis editorial si cambió el documento.
+
 2. **2. Entradas e Insumos:**
    - Caso de Negocio (Business Case de equipamiento hardware y servicios cloud).
    - Factores Ambientales de la Empresa (EEF) y marco tributario SUNAT.

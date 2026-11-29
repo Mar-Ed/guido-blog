@@ -1,0 +1,162 @@
+{
+  "title": "Diagramas de red del proyecto",
+  "description": "Lectura del documento EDT de Inversiones Guido: una vista general y las ocho fases de la propuesta de redes y servicios cloud. Cada lámina conserva el gráfico del PDF y cuenta con un análisis de sus actividades y dependencias.",
+  "legend": [
+    { "code": "FS", "name": "Final a inicio", "description": "La actividad sucesora puede iniciar cuando finaliza su predecesora. Es la relación por defecto del documento." },
+    { "code": "SS", "name": "Inicio a inicio", "description": "El inicio de la sucesora depende del inicio de su predecesora; permite programar trabajo solapado." },
+    { "code": "FF", "name": "Final a final", "description": "La finalización de la sucesora depende de la finalización de su predecesora." },
+    { "code": "+n d", "name": "Desfase en días hábiles", "description": "Añade una espera a la relación indicada. Los nodos de borde discontinuo identifican actividades de otras fases." }
+  ],
+  "reviewPoints": [
+    "El gráfico general resume la secuencia entre fases; los detalles incluyen relaciones SS y FF. Sus vínculos deben conciliarse con ProjectLibre para confirmar los solapamientos y fechas.",
+    "Los desfases FS+5d de adquisiciones y SS+2d de cableado están dibujados en el PDF. Su aplicación al calendario requiere validar plazos de proveedores y organización del trabajo.",
+    "La ruta crítica y las holguras requieren duraciones, calendarios y relaciones completas. El PDF permite revisar precedencias; esos resultados se contrastan con el Gantt.",
+    "Las 120 actividades corresponden a las fases 1.1 a 1.8. Los nodos externos se muestran como referencias de dependencia y no se suman nuevamente."
+  ],
+  "slides": [
+    {
+      "number": 1,
+      "label": "General",
+      "title": "Proyecto completo: relación entre fases",
+      "summary": "Presenta el recorrido desde el comienzo hasta el cierre, conectando gestión, diseño, compras, red, puestos, cloud, capacitación y aceptación.",
+      "keyPoints": [
+        "La fase 1.1 se representa en dos momentos: acta y planes al inicio, y seguimiento y cierre al final del recorrido.",
+        "El diseño técnico alimenta varias fases mediante dependencias que atraviesan el diagrama.",
+        "La aceptación de la solución enlaza con la gestión de cierre y el fin del proyecto."
+      ],
+      "relations": [
+        "Las flechas largas conectan fases no contiguas; conviene leerlas junto con el detalle de cada paquete.",
+        "La vista general funciona como guía para ubicar las ocho fases y sus entregables."
+      ],
+      "application": "Permite explicar a gerencia cómo se coordinarán la conectividad del almacén y la tienda, el equipamiento y la puesta en operación de los servicios contratados."
+    },
+    {
+      "number": 2,
+      "label": "Gestión",
+      "title": "1.1. Gestión del proyecto documentada",
+      "summary": "Organiza la autorización del proyecto, sus planes de trabajo, el seguimiento y la entrega del informe final.",
+      "keyPoints": [
+        "Acordar objetivo y alcance con gerencia, identificar interesados, redactar el acta y obtener su firma.",
+        "Preparar cronograma, costos por paquete, reserva, riesgos y comunicaciones.",
+        "Medir avance, informar cambios y comparar los resultados con el objetivo SMART antes de recoger lecciones y cerrar."
+      ],
+      "relations": [
+        "El diagrama incluye relaciones SS en el seguimiento y FF para vincular la aceptación con el cierre del avance.",
+        "El nodo externo A1.8.4.3 representa la firma del acta de aceptación que alimenta la gestión de cierre."
+      ],
+      "application": "Da a Guido responsables, decisiones de aprobación y evidencia para controlar alcance, presupuesto y resultados del proyecto TI."
+    },
+    {
+      "number": 3,
+      "label": "Diseño",
+      "title": "1.2. Diseño técnico aprobado",
+      "summary": "Define la infraestructura y los servicios necesarios a partir de visitas, mediciones y entrevistas con almacén y ventas.",
+      "keyPoints": [
+        "Registrar equipos, conexiones y cobertura en almacén, taller y tienda, y medir Internet y el enlace.",
+        "Validar los puestos operativos y dimensionar puntos cableados, Wi-Fi, equipos de red y UPS.",
+        "Comparar servicios cloud, verificar el mecanismo de emisión electrónica contemplado y aprobar diseño y selección."
+      ],
+      "relations": [
+        "La firma de gerencia A1.1.1.4 habilita las ramas de levantamiento y evaluación.",
+        "La relación SS conecta el recorrido de las áreas con el registro de equipos; las ramas convergen en el diseño y la selección del servicio."
+      ],
+      "application": "Permite ajustar cantidades, cobertura y compatibilidad a la operación real de la mueblería antes de comprometer compras."
+    },
+    {
+      "number": 4,
+      "label": "Adquisiciones",
+      "title": "1.3. Servicios y equipos adquiridos",
+      "summary": "Convierte el diseño y el presupuesto aprobados en contratos de conectividad y cloud, órdenes de compra y equipos recibidos.",
+      "keyPoints": [
+        "Solicitar propuestas de Internet y enlace y acordar capacidad y condiciones.",
+        "Seleccionar el plan cloud y negociar soporte y condiciones de contratación.",
+        "Comparar cotizaciones y garantías, autorizar las compras y verificar cantidad y estado al recibir."
+      ],
+      "relations": [
+        "Los nodos externos remiten al diseño aprobado, la selección cloud y el presupuesto aprobado.",
+        "FS+5d aparece entre enviar la orden al proveedor y recibir los equipos: incorpora cinco días hábiles de espera en esa relación."
+      ],
+      "application": "Ayuda a Guido a controlar qué se contrata, cuánto se autoriza y cuándo estarán disponibles los recursos para instalar."
+    },
+    {
+      "number": 5,
+      "label": "Red y enlace",
+      "title": "1.4. Red local y enlace operativos",
+      "summary": "Prepara y prueba la conectividad que permitirá operar desde almacén y tienda, incluyendo seguridad y respaldo eléctrico.",
+      "keyPoints": [
+        "Instalar canalización y cableado, rotular puntos y probar cada conexión.",
+        "Configurar switches, router, accesos, seguridad y el enlace entre áreas.",
+        "Instalar UPS, simular un corte eléctrico, corregir fallas y documentar las pruebas por puesto."
+      ],
+      "relations": [
+        "La recepción de equipos y el contrato de conectividad figuran como entradas de otras fases.",
+        "SS+2d une el inicio del cableado con la instalación y rotulado de puntos: la segunda actividad puede comenzar dos días hábiles después del inicio de la primera."
+      ],
+      "application": "Sustenta las pruebas de cobertura, estabilidad y continuidad necesarias para compartir registros entre las áreas de Guido."
+    },
+    {
+      "number": 6,
+      "label": "Puestos",
+      "title": "1.5. Puestos operativos equipados",
+      "summary": "Prepara los equipos de trabajo, las lectoras, la impresión de comprobantes y la identificación de los productos.",
+      "keyPoints": [
+        "Instalar computadoras, conectarlas a la red y configurar el acceso al servicio cloud.",
+        "Instalar lectoras e impresoras y comprobar lectura e impresión mediante pruebas.",
+        "Definir códigos de productos, generar etiquetas y aplicarlas a productos y tableros."
+      ],
+      "relations": [
+        "Las entradas externas incluyen cobertura verificada, UPS instaladas y servicio cloud seleccionado y activado.",
+        "La instalación de lectoras y la instalación de impresoras se vinculan con una relación SS para coordinar sus inicios."
+      ],
+      "application": "Relaciona el equipamiento físico con el registro de muebles, materiales y ventas, manteniendo una identificación consistente."
+    },
+    {
+      "number": 7,
+      "label": "Cloud",
+      "title": "1.6. Servicios cloud configurados",
+      "summary": "Configura los accesos y los registros del servicio contratado, desde la carga inicial del inventario hasta la emisión y la recuperación de copias.",
+      "keyPoints": [
+        "Definir roles, crear usuarios y verificar permisos de acceso.",
+        "Recopilar y depurar registros, cargar productos y stock y conciliar con el conteo físico.",
+        "Probar entradas, salidas, ventas, consulta de stock, comprobantes y restauración de una copia."
+      ],
+      "relations": [
+        "Los siete nodos externos remiten a activación cloud, levantamiento aprobado, codificación, etiquetado, enlace, acceso desde puestos e impresión de prueba.",
+        "Las flechas conectan los controles de acceso, la preparación de datos y las pruebas operativas con resultados de red y equipamiento."
+      ],
+      "application": "Vincula el inventario físico de Guido con los registros consultables por almacén y tienda y con las pruebas de emisión electrónica del proyecto."
+    },
+    {
+      "number": 8,
+      "label": "Capacitación",
+      "title": "1.7. Procedimientos y personal capacitado",
+      "summary": "Establece formatos, responsabilidades, conciliación y práctica guiada para que los usuarios puedan operar la solución.",
+      "keyPoints": [
+        "Revisar formatos, diseñar uno común y aprobarlo con los responsables.",
+        "Definir pasos y conciliaciones y documentar los procedimientos de operación.",
+        "Capacitar en puestos, lectoras y cloud y entregar guías con respuestas ante fallos."
+      ],
+      "relations": [
+        "El diagrama relaciona esta fase con el levantamiento, el registro desde ambas áreas, el comprobante de prueba y las lectoras verificadas.",
+        "Incluye SS entre la definición de responsables y la conciliación, y FF entre la redacción de guías y la incorporación de instrucciones ante fallos."
+      ],
+      "application": "Ayuda a que el personal de Guido mantenga los mismos criterios para registrar movimientos, comprobar stock y atender incidencias."
+    },
+    {
+      "number": 9,
+      "label": "Aceptación",
+      "title": "1.8. Solución probada y aceptada",
+      "summary": "Integra las pruebas funcionales y de continuidad, la operación asistida y la entrega formal a gerencia.",
+      "keyPoints": [
+        "Diseñar un protocolo y probar inventario, ventas y comprobantes, con registro y corrección de incidencias.",
+        "Simular cortes de Internet y energía y documentar la restauración de una copia.",
+        "Operar en condiciones reales, entregar documentación y accesos y firmar el acta de aceptación."
+      ],
+      "relations": [
+        "Siete referencias externas reúnen evidencias de red, inventario, etiquetado, emisión, recuperación, práctica guiada y entrega de guías.",
+        "Las relaciones SS y FF coordinan pruebas e incidencias y la elaboración del informe de operación asistida. El acta A1.8.4.3 enlaza con el cierre de 1.1."
+      ],
+      "application": "Proporciona una base de aceptación para comprobar con gerencia que la propuesta funciona en la operación del almacén y la tienda."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+Diagrama de red · Fase 1.5 Puestos operativos equipados
+Método de diagramación por precedencia · 10 actividades · nodos = actividades, flechas = relaciones lógicas
+Leyenda
+FS (final a inicio, por defecto)
+SS (inicio a inicio)
+FF (final a final)
+Actividad de otra fase
+n d = retraso en días hábiles
+SS
+A1.5.1.1
+Instalar equipos en los
+ puestos
+A1.5.1.2
+Conectarlos a la red
+A1.5.1.3
+Configurar acceso al cloud
+A1.5.2.1
+Instalar las lectoras
+A1.5.2.2
+Configurar y probar lectura
+A1.5.3.1
+Instalar y configurar
+ impresoras
+A1.5.3.2
+Imprimir ticket de prueba
+A1.5.4.1
+Definir codificación de
+ productos
+A1.5.4.2
+Generar e imprimir etiquetas
+A1.5.4.3
+Etiquetar productos y tableros
+A1.4.2.3
+Verificar cobertura
+A1.4.4.1
+Instalar UPS en puestos
+ críticos
+A1.3.1.2.3
+Contratar y activar
+ suscripción
+A1.2.5.4
+Elegir el servicio y aprobar
+Predecesoras de otras fases

@@ -1,0 +1,61 @@
+Diagrama de red · Fase 1.6 Servicios cloud configurados
+Método de diagramación por precedencia · 15 actividades · nodos = actividades, flechas = relaciones lógicas
+Leyenda
+FS (final a inicio, por defecto)
+SS (inicio a inicio)
+FF (final a final)
+Actividad de otra fase
+n d = retraso en días hábiles
+A1.6.1.1
+Definir roles
+A1.6.1.2
+Crear usuarios y permisos
+A1.6.1.3
+Verificar control de accesos
+A1.6.2.1
+Recopilar registros en papel y
+ Excel
+A1.6.2.2
+Depurar y cargar productos y
+ stock
+A1.6.2.3
+Conteo físico y conciliación
+A1.6.3.1
+Configurar entradas, salidas y
+ ventas
+A1.6.3.2
+Habilitar consulta de stock
+A1.6.3.3
+Probar registro desde ambas
+ áreas
+A1.6.4.1
+Gestionar autorizaciones SUNAT
+A1.6.4.2
+Configurar series y datos
+A1.6.4.3
+Emitir comprobante de prueba
+A1.6.5.1
+Programar copias de seguridad
+A1.6.5.2
+Definir procedimiento de
+ recuperación
+A1.6.5.3
+Restaurar una copia de prueba
+A1.3.1.2.3
+Contratar y activar
+ suscripción
+A1.2.1.4
+Elaborar plano e informe y
+ aprobar
+A1.5.4.1
+Definir codificación de
+ productos
+A1.5.4.3
+Etiquetar productos y tableros
+A1.4.3.3
+Probar estabilidad y velocidad
+A1.5.1.3
+Configurar acceso al cloud
+A1.5.3.2
+Imprimir ticket de prueba
+Predecesoras de otras fases

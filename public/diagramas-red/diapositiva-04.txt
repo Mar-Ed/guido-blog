@@ -1,0 +1,54 @@
+Diagrama de red · Fase 1.3 Servicios y equipos adquiridos
+Método de diagramación por precedencia · 15 actividades · nodos = actividades, flechas = relaciones lógicas
+Leyenda
+FS (final a inicio, por defecto)
+SS (inicio a inicio)
+FF (final a final)
+Actividad de otra fase
+n d = retraso en días hábiles
+FS+5d
+A1.3.1.1.1
+Solicitar propuestas de
+ Internet y enlace
+A1.3.1.1.2
+Negociar capacidad y
+ condiciones
+A1.3.1.1.3
+Firmar el contrato
+A1.3.1.2.1
+Seleccionar el plan cloud
+A1.3.1.2.2
+Negociar soporte y condiciones
+A1.3.1.2.3
+Contratar y activar
+ suscripción
+A1.3.2.1.1
+Pedir cotizaciones desglosadas
+A1.3.2.1.2
+Comparar precios, plazos y
+ garantías
+A1.3.2.1.3
+Elegir proveedor con gerencia
+A1.3.2.2.1
+Elaborar órdenes de compra
+A1.3.2.2.2
+Obtener autorización de
+ gerencia
+A1.3.2.2.3
+Enviar al proveedor y
+ confirmar entrega
+A1.3.2.3.1
+Recibir los equipos
+A1.3.2.3.2
+Verificar cantidad y estado
+A1.3.2.3.3
+Registrar, rotular y firmar
+ acta
+A1.2.4.4
+Aprobar el diseño
+A1.2.5.4
+Elegir el servicio y aprobar
+A1.1.2.2.3
+Consolidar y aprobar
+ presupuesto
+Predecesoras de otras fases

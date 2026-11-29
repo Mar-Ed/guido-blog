@@ -1,0 +1,42 @@
+Diagrama de red · Proyecto completo (nivel de fases)
+Cada nodo resume una fase; las flechas muestran de qué fase depende cada una. 1.1 se divide en planificación (A1.1.1 y A1.1.2) y seguimiento y cierre (A1.1.3 y A1.1.4)
+Leyenda
+FS (final a inicio, por defecto)
+SS (inicio a inicio)
+FF (final a final)
+Actividad de otra fase
+n d = retraso en días hábiles
+Comienzo
+1.1 Gestión:
+acta y planes
+ (A1.1.1,
+ A1.1.2)
+1.2 Diseño
+ técnico
+aprobado
+1.3 Servicios
+ y equipos
+adquiridos
+1.4 Red local
+ y enlace
+operativos
+1.5 Puestos
+ operativos
+equipados
+1.6 Servicios
+ cloud
+configurados
+1.7
+Procedimientos
+ y personal
+capacitado
+1.8 Solución
+ probada y
+ aceptada
+1.1 Gestión:
+seguimiento y
+ cierre
+(A1.1.3,
+A1.1.4)
+Fin
+Las flechas largas indican dependencias entre fases no contiguas (por ejemplo, 1.2 Diseño alimenta a 1.3, 1.5, 1.6 y 1.7; 1.8 cierra con 1.1 seguimiento y cierre).

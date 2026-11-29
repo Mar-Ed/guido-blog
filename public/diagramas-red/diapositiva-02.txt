@@ -1,0 +1,70 @@
+Diagrama de red · Fase 1.1 Gestión del proyecto documentada
+Método de diagramación por precedencia · 23 actividades · nodos = actividades, flechas = relaciones lógicas
+Leyenda
+FS (final a inicio, por defecto)
+SS (inicio a inicio)
+FF (final a final)
+Actividad de otra fase
+n d = retraso en días hábiles
+FF
+SS
+A1.1.1.1
+Reunir con gerencia: objetivo
+ y alcance
+A1.1.1.2
+Identificar interesados y
+ roles
+A1.1.1.3
+Redactar el acta de
+ constitución
+A1.1.1.4
+Obtener la firma de gerencia
+A1.1.2.1.1
+Listar actividades de los
+ paquetes
+A1.1.2.1.2
+Estimar duraciones y
+ dependencias
+A1.1.2.1.3
+Fijar hitos y ruta crítica
+A1.1.2.1.4
+Presentar y aprobar cronograma
+A1.1.2.2.1
+Estimar costos por paquete
+A1.1.2.2.2
+Incluir reserva para
+ imprevistos
+A1.1.2.2.3
+Consolidar y aprobar
+ presupuesto
+A1.1.2.3.1
+Identificar riesgos
+A1.1.2.3.2
+Evaluar probabilidad e impacto
+A1.1.2.3.3
+Definir respuestas y
+ responsables
+A1.1.2.4.1
+Elaborar matriz de interesados
+A1.1.2.4.2
+Definir frecuencia y medios
+A1.1.2.4.3
+Validar plan de comunicaciones
+A1.1.3.1
+Medir el avance semanal
+A1.1.3.2
+Elaborar y enviar informe de
+ avance
+A1.1.3.3
+Registrar y aprobar cambios
+A1.1.4.1
+Comparar resultados con
+ objetivo SMART
+A1.1.4.2
+Recoger lecciones aprendidas
+A1.1.4.3
+Elaborar y entregar informe
+ final
+A1.8.4.3
+Firmar el acta de aceptación
+Predecesoras de otras fases
