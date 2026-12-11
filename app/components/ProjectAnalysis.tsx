@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import FieldEvidence from "./FieldEvidence";
 import analysis from "../data/project-analysis.json";
 import { AnalysisTreeGraphic, AlternativesGraphic, type AnalysisTree } from "./AnalysisGraphics";
 import AlternativeEvaluation, { AlternativeActions, AnalysisDetails } from "./AlternativeEvaluation";
@@ -95,6 +96,7 @@ export default function ProjectAnalysis() {
         </GraphicFrame>
         <p className="text-sm leading-relaxed text-slate-600">{analysis.problem.note}</p>
         <TreeOutline tree={analysis.problem} />
+        <FieldEvidence group="registros" headingLevel={4} />
       </section>
 
       <section id="arbol-objetivos" aria-labelledby="arbol-objetivos-titulo" className="scroll-mt-24 space-y-5">

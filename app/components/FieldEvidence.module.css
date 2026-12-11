@@ -1,0 +1,74 @@
+.section {
+  container-type: inline-size;
+  scroll-margin-top: 6rem;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  align-items: start;
+  gap: 1.25rem;
+}
+
+.photoButton {
+  display: block;
+  width: 100%;
+  cursor: zoom-in;
+  text-align: left;
+}
+
+.photoFrame {
+  position: relative;
+  display: block;
+  aspect-ratio: 1;
+  background: #eef2f6;
+}
+
+.landscape {
+  aspect-ratio: 16 / 10;
+}
+
+.panoramas,
+.visit {
+  grid-template-columns: 1fr;
+}
+
+.dialog {
+  width: min(68rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: 0;
+  overflow-y: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  background: #fff;
+  color: #0f172a;
+  box-shadow: 0 1.5rem 4rem #0f172a40;
+}
+
+.dialog::backdrop {
+  background: #020617d9;
+}
+
+.dialogImage {
+  position: relative;
+  height: min(60dvh, 42rem);
+  min-height: 12rem;
+  background: #0f172a;
+}
+
+@container (min-width: 40rem) {
+  .panoramas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .panoramas > :first-child {
+    grid-column: 1 / -1;
+  }
+
+  .visit > figure {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    align-items: center;
+  }
+}

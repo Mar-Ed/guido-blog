@@ -5,6 +5,7 @@ import FirstInterview from './components/FirstInterview';
 import ProjectAnalysis from './components/ProjectAnalysis';
 import ProjectSchedule from './components/ProjectSchedule';
 import ProjectNetworkDiagrams from './components/ProjectNetworkDiagrams';
+import FieldEvidence, { FieldEvidenceIndex } from './components/FieldEvidence';
 
 export default function Home() {
   const [sidebarOpen, setSidebarOpen] = useState(false);
@@ -162,7 +163,7 @@ export default function Home() {
           <button onClick={() => scrollTo('salidas-pmbok', 'salidas')} className="hover:text-blue-600 transition-colors">
             4. Registro Stakeholders
           </button>
-          <button onClick={() => scrollTo('galeria-fotos', 'empresa')} className="hover:text-blue-600 transition-colors">
+          <button onClick={() => scrollTo('evidencias-campo', 'empresa')} className="hover:text-blue-600 transition-colors">
             Evidencias de Campo
           </button>
           
@@ -184,7 +185,7 @@ export default function Home() {
       )}
 
       {/* Sidebar */}
-      <aside className={`bg-white w-72 h-full pt-16 border-r border-slate-200 flex flex-col fixed lg:relative z-20 transform ${sidebarOpen ? 'translate-x-0' : '-translate-x-full'} lg:translate-x-0 transition-transform duration-300 ease-in-out shadow-lg lg:shadow-none`}>
+      <aside className={`bg-white w-72 shrink-0 h-full pt-16 border-r border-slate-200 flex flex-col fixed lg:relative z-20 transform ${sidebarOpen ? 'translate-x-0' : '-translate-x-full'} lg:translate-x-0 transition-transform duration-300 ease-in-out shadow-lg lg:shadow-none`}>
         <div className="p-6 border-b border-slate-100 bg-slate-50/50">
           <span className="text-[10px] font-extrabold text-blue-600 uppercase tracking-widest block mb-1">Curso Académico</span>
           <h2 className="font-bold text-lg text-slate-900 leading-snug">Formulación de Proyectos TI</h2>
@@ -223,7 +224,7 @@ export default function Home() {
                 <span>Lienzo Canvas (BMC)</span>
                 <span className="text-[10px] bg-teal-100 text-teal-800 font-bold px-1.5 py-0.2 rounded">9 Bloques</span>
               </li>
-              <li onClick={() => scrollTo('galeria-fotos', 'empresa')} className="py-1.5 pl-4 text-sm text-slate-600 hover:text-blue-600 cursor-pointer transition-colors rounded-r-md hover:bg-slate-50">
+              <li onClick={() => scrollTo('evidencias-campo', 'empresa')} className="py-1.5 pl-4 text-sm text-slate-600 hover:text-blue-600 cursor-pointer transition-colors rounded-r-md hover:bg-slate-50">
                 Evidencias de Campo
               </li>
             </ul>
@@ -363,7 +364,7 @@ export default function Home() {
       </aside>
 
       {/* Main Content */}
-      <main className="flex-1 h-full pt-16 overflow-y-auto relative p-6 md:p-10 lg:p-14">
+      <main className="flex-1 min-w-0 h-full pt-16 overflow-y-auto relative p-6 md:p-10 lg:p-14">
         <div className="max-w-6xl mx-auto space-y-16">
           
           {/* Hero Section */}
@@ -605,6 +606,8 @@ export default function Home() {
               </div>
             </div>
 
+            <FieldEvidence group="taller" />
+
             {/* Los 3 Pilares del Proyecto de Infraestructura TI (Sin Código) */}
             <div className="bg-white rounded-2xl border border-slate-200 p-6 md:p-8 shadow-sm space-y-6">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-100">
@@ -667,6 +670,8 @@ export default function Home() {
                 </div>
               </div>
             </div>
+
+            <FieldEvidence group="puestos" />
 
             {/* ========================================================
                 LIENZO BUSINESS MODEL CANVAS (SITUACIÓN ACTUAL)
@@ -942,6 +947,8 @@ export default function Home() {
               </div>
             </div>
 
+            <FieldEvidenceIndex />
+
             {/* Galería de Evidencias Fotográficas de Campo */}
             <div id="galeria-fotos" className="pt-6">
               <div className="flex items-center justify-between mb-6">
@@ -1104,6 +1111,8 @@ export default function Home() {
             </div>
           </div>
 
+          <FieldEvidence group="almacen" />
+
           <hr className="border-slate-200" />
 
           <ProjectAnalysis />
@@ -1213,6 +1222,8 @@ export default function Home() {
           </div>
 
           <hr className="border-slate-200" />
+
+          <FieldEvidence group="entorno" />
 
           {/* ========================================================
               SECCIÓN 3: HERRAMIENTAS Y TÉCNICAS UTILIZADAS
@@ -1353,6 +1364,8 @@ export default function Home() {
             </div>
 
             <FirstInterview />
+
+            <FieldEvidence group="visita" />
           </div>
 
           <hr className="border-slate-200" />
