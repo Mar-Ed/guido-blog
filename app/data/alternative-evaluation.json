@@ -79,18 +79,18 @@
   "justifications": [
     {
       "id": "A1",
-      "status": "Alcance parcial",
-      "text": "Aprovecha equipos y ordena registros. Su integración entre áreas es limitada; puede servir como mejora transitoria."
+      "status": "Parcial · no admitida",
+      "text": "Solución parcial: ordena archivos, pero no integra en tiempo real almacén y tienda; se excluye de la selección final."
     },
     {
       "id": "A2",
-      "status": "Factibilidad por contrastar",
-      "text": "Centraliza recursos en un servidor propio. Requiere conectividad, respaldos y soporte local."
+      "status": "Admitida · simulación",
+      "text": "Cubre el alcance mediante servidor local; exige mayor inversión y soporte de infraestructura propia."
     },
     {
       "id": "A3",
-      "status": "Prioridad de estudio",
-      "text": "Facilita el acceso desde ambas áreas. Requiere Internet, servicios compatibles y costos recurrentes sustentados."
+      "status": "Seleccionada · simulación",
+      "text": "Seleccionada: integración cloud, mejor puntaje ponderado y mayor VAN entre las opciones admitidas."
     }
   ],
   "costItems": [
@@ -141,12 +141,5 @@
       "measurement": "Medir minutos de registro, confirmación de stock y conciliación antes y después de una prueba.",
       "condition": "Distinguir capacidad liberada de ahorro efectivo; para un VAN financiero se necesita un efecto de caja sustentado."
     }
-  ],
-  "pendingData": [
-    ["I₀ · Inversión inicial", "Cotizaciones de cada alternativa y alcance común aprobado."],
-    ["Cₜ · Costos durante la operación", "Servicios, Internet, soporte, energía, mantenimiento y reposiciones."],
-    ["Bₜ · Beneficios monetarios", "Gastos evitados, pérdidas verificables y margen incremental sustentados."],
-    ["n y r · Horizonte y tasa de descuento", "Definición con gerencia; mismos periodos, moneda y tratamiento de inflación para las alternativas."],
-    ["ΔQ · Efecto operativo adicional", "Operaciones correctamente registradas y consultables desde ambas áreas respecto de la situación base."]
   ]
 }

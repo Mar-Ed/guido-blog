@@ -2,8 +2,9 @@
 
 import { useState } from 'react';
 import schedule from '../data/project-schedule.json';
+import simulation from '../data/project-simulation.json';
 import { buildWeeklyPlan, formatDate, reconcileFunding } from '../lib/project-baselines';
-import { formatCost } from '../lib/project-costs';
+import { formatCost, formatProjectNumber } from '../lib/project-costs';
 import { downloadCsv } from '../lib/project-exports';
 import ProjectDetails, { projectActionClass, projectInputClass } from './ProjectDetails';
 
@@ -34,7 +35,7 @@ function WeeklyTable({ plan }: { plan: WeeklyPlan }) {
 
 export default function ProjectFundingCurve({ plan }: { plan: WeeklyPlan }) {
   const [selected, setSelected] = useState(5);
-  const [capacity, setCapacity] = useState('');
+  const [capacity, setCapacity] = useState(String(simulation.weeklyCashCapacity));
   const { weeks, reserves, releaseWeeks } = plan;
   const current = weeks[selected];
   const capacityValue = Number(capacity);
@@ -51,7 +52,7 @@ export default function ProjectFundingCurve({ plan }: { plan: WeeklyPlan }) {
   const tooltipY = Math.max(60, Math.min(195, y(current.baselineAccumulatedCents) - 85));
   function exportFlow() {
     downloadCsv('guido-LB01-flujo-semanal.csv', [
-      ['Propuesta según Gantt general; importes en PEN; no es aprobación de caja'],
+      ['SIM-01; Gantt consolidado LB-01-SIM; importes en PEN; datos académicos ficticios'],
       ['Concepto', ...weeks.map(w => `${w.label} ${w.start} / ${w.finish}`), 'Total o saldo final'],
       ...plan.phases.map(phase => [phase.phase, ...phase.weeklyCents.map(v => (v / 100).toFixed(2)), (phase.totalCents / 100).toFixed(2)]),
       ...[
@@ -68,13 +69,13 @@ export default function ProjectFundingCurve({ plan }: { plan: WeeklyPlan }) {
   }
 
   return <section id="curva-s" aria-labelledby="curva-s-titulo" className="min-w-0 scroll-mt-24 space-y-5">
-    <header><p className="text-xs font-bold uppercase tracking-wider text-blue-700">7.3 · Distribución temporal y fondos propios</p><h5 id="curva-s-titulo" className="mt-2 text-xl font-bold text-slate-900">Curva S y Requisitos de Financiamiento</h5><p className="mt-3 text-sm leading-relaxed text-slate-600">Cada costo de fase se prorratea uniformemente entre sus días hábiles del Gantt general. El redondeo a céntimos conserva los ocho subtotales exactos. La contingencia se distribuye proporcionalmente al costo directo semanal; la reserva de gestión permanece fuera de la línea base.</p></header>
+    <header><p className="text-xs font-bold uppercase tracking-wider text-blue-700">7.3 · Distribución temporal y fondos propios</p><h5 id="curva-s-titulo" className="mt-2 text-xl font-bold text-slate-900">Curva S y Requisitos de Financiamiento</h5><p className="mt-3 text-sm leading-relaxed text-slate-600">Cada costo de fase se prorratea uniformemente entre sus días hábiles del Gantt consolidado LB-01-SIM. El redondeo a céntimos conserva los ocho subtotales exactos. La contingencia se distribuye proporcionalmente al costo directo semanal; la reserva de gestión permanece fuera de la línea base.</p></header>
     <div className="rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
       <div className="mb-4 flex flex-wrap gap-x-5 gap-y-2 text-xs font-semibold text-slate-700"><span><span className="mr-2 inline-block h-1 w-6 bg-blue-600 align-middle" />Línea base acumulada</span><span><span className="mr-2 inline-block h-1 w-6 bg-teal-700 align-middle" />Fondos acumulados · escalones</span><span><span className="mr-2 inline-block w-6 border-t-2 border-dashed border-slate-800 align-middle" />Presupuesto total</span><span><span className="mr-2 inline-block w-6 border-t-2 border-dotted border-slate-500 align-middle" />Directo acumulado</span></div>
       <div className="overflow-x-auto">
         <svg viewBox="0 0 760 330" className="h-auto w-full min-w-[540px]" role="group" aria-labelledby="curva-s-svg-titulo curva-s-svg-desc">
           <title id="curva-s-svg-titulo">Costo acumulado y financiamiento de Inversiones Guido</title><desc id="curva-s-svg-desc">Seleccione uno de los doce puntos con el teclado o el puntero. La línea azul representa la línea base, la escalonada los fondos disponibles al inicio de cada semana y la horizontal el techo presupuestario.</desc>
-          {[0, 1, 2, 3, 4].map(tick => { const amount = max * tick / 4; return <g key={tick}><line x1="75" x2="723" y1={y(amount)} y2={y(amount)} stroke="#e2e8f0" /><text x="65" y={y(amount) + 4} textAnchor="end" fontSize="11" fill="#475569">{(amount / 100).toLocaleString('es-PE')}</text></g>; })}
+          {[0, 1, 2, 3, 4].map(tick => { const amount = max * tick / 4; return <g key={tick}><line x1="75" x2="723" y1={y(amount)} y2={y(amount)} stroke="#e2e8f0" /><text x="65" y={y(amount) + 4} textAnchor="end" fontSize="11" fill="#475569">{formatProjectNumber(amount / 100)}</text></g>; })}
           <text x="10" y="20" fontSize="11" fill="#475569">Soles (S/)</text>
           <path d={`${baselinePath} L723,285 Z`} fill="#eff6ff" />
           <path d={fundingPath} fill="none" stroke="#0f766e" strokeWidth="3" />
@@ -91,16 +92,16 @@ export default function ProjectFundingCurve({ plan }: { plan: WeeklyPlan }) {
     </div>
     <ProjectDetails title="Ver tabla temporal S1–S12 y descargar el flujo">
       <WeeklyTable plan={plan} /><button type="button" onClick={exportFlow} className={projectActionClass}><i className="fas fa-download" aria-hidden="true" />Descargar flujo semanal (CSV)</button>
-      <p className="text-sm leading-relaxed text-slate-600">El costo se reconoce en la fase que utiliza el entregable, manteniendo el criterio del apartado 7.3. Este prorrateo es una propuesta de valor planificado; los pagos de equipos se ajustarán a las cotizaciones y condiciones de compra de 1.3. Los fondos adelantados cubren bloques de semanas, no pagos contractuales confirmados. El primer año agrega aparte los doce meses de operación.</p>
+      <p className="text-sm leading-relaxed text-slate-600">El costo se reconoce en la fase que usa el entregable, manteniendo el criterio de 7.3. En SIM-01 se supone que 1.3 compromete las compras y que el proveedor entrega y cobra los equipos por lotes durante su instalación en 1.4/1.5; no exige anticipos adicionales. Los fondos adelantados cubren cada bloque de semanas y las reservas. El primer año agrega aparte doce meses de operación. Estas condiciones son supuestos académicos, no contratos reales.</p>
     </ProjectDetails>
     <section aria-labelledby="conciliacion-fondos-titulo" className="space-y-4 rounded-xl border border-slate-200 bg-slate-50 p-4 sm:p-5">
       <h6 id="conciliacion-fondos-titulo" className="text-lg font-bold text-slate-900">Conciliación del Límite de Financiamiento</h6>
-      <p className="text-sm leading-relaxed text-slate-600">Propuesta: liberar fondos propios al inicio de S1, S3, S6 y S9 para cubrir cada bloque hasta el próximo desembolso. La última liberación incluye la reserva de gestión, si se asigna. Gerencia debe validar capacidad de caja, fechas de pago y disponibilidad de reservas.</p>
-      <label htmlFor="capacidad-caja" className="block max-w-sm text-sm font-semibold text-slate-800">Capacidad disponible por semana (S/)<input id="capacidad-caja" type="number" min="0" step="0.01" inputMode="decimal" placeholder="Ingrese el límite validado por la empresa" value={capacity} onChange={event => setCapacity(event.target.value)} aria-describedby="capacidad-caja-ayuda" aria-invalid={capacity !== '' && !capacityValid} className={`mt-2 ${projectInputClass}`} /></label>
-      <p id="capacidad-caja-ayuda" className="text-xs leading-relaxed text-slate-600">Límite constante de fondos propios libres cada semana, después de otras obligaciones y operación. No se ha informado un importe real. Si la capacidad varía, se requiere una conciliación por periodo antes de aprobar.</p>
-      <div role="status" className="rounded-lg border border-slate-200 bg-white p-4 text-sm leading-relaxed"><p className="font-semibold text-slate-900">Cobertura del plan: {reconciliation.covered ? 'los fondos acumulados cubren la línea base cada semana.' : 'se requiere ajustar los desembolsos.'}</p><p className="mt-2 text-slate-700">{reconciliation.breaches === null ? 'Capacidad real de caja: pendiente de confirmar. Ingrese un límite válido para evaluarla.' : reconciliation.breaches.length ? `El límite ingresado se excede en ${reconciliation.breaches.map(item => `S${item.week} (${formatCost(item.gapCents)} adicionales)`).join(', ')}. Adelantar o fraccionar los fondos requiere revisión y aprobación de gerencia.` : 'Los cuatro desembolsos se ajustan al límite semanal ingresado. Resultado de simulación; requiere validación y aprobación de gerencia.'}</p></div>
-      <div className="overflow-x-auto rounded-lg border border-slate-200 bg-white"><table className="w-full min-w-[600px] text-left text-sm"><caption className="sr-only">Liberaciones propuestas de financiamiento propio</caption><thead className="bg-slate-50"><tr><th scope="col" className="p-3">Liberación / finalidad</th><th scope="col" className="p-3">Inicio del periodo</th><th scope="col" className="p-3 text-right">Desembolso</th><th scope="col" className="p-3 text-right">Contra límite</th></tr></thead><tbody className="divide-y divide-slate-100">{releaseWeeks.map((index, i) => <tr key={index}><th scope="row" className="p-3 font-medium">{weeks[index].label} · {periodLabels[i]}</th><td className="p-3">{formatDate(weeks[index].start)}</td><td className="whitespace-nowrap p-3 text-right tabular-nums">{formatCost(weeks[index].fundingCents)}</td><td className="p-3 text-right">{!capacityValid ? 'Pendiente' : weeks[index].fundingCents <= Math.round(capacityValue * 100) ? 'Dentro del límite' : 'Excede el límite'}</td></tr>)}</tbody></table></div>
-      <p className="text-xs leading-relaxed text-slate-600">Operación: se requiere además S/ 473 al mes durante 12 meses (S/ 5,676), desde la activación. Esa provisión debe conciliarse con la caja operativa y no se vuelve a sumar a la curva de implementación.</p>
+      <p className="text-sm leading-relaxed text-slate-600">Estrategia adoptada en SIM-01: liberar fondos propios al inicio de S1, S3, S6 y S9 para cubrir cada bloque hasta el próximo desembolso. La última liberación incorpora la reserva de gestión. El caso base asigna S/ 10,000 de capacidad semanal libre, después de otras obligaciones y de provisionar la operación. Puede cambiarse el límite para explorar otros escenarios.</p>
+      <label htmlFor="capacidad-caja" className="block max-w-sm text-sm font-semibold text-slate-800">Capacidad disponible por semana (S/)<input id="capacidad-caja" type="number" min="0" step="0.01" inputMode="decimal" placeholder="Límite del escenario en soles" value={capacity} onChange={event => setCapacity(event.target.value)} aria-describedby="capacidad-caja-ayuda" aria-invalid={capacity !== '' && !capacityValid} className={`mt-2 ${projectInputClass}`} /></label>
+      <p id="capacidad-caja-ayuda" className="text-xs leading-relaxed text-slate-600">Supuesto ficticio del ejercicio: capacidad constante de S/ 10,000 por semana. Se reserva aparte S/ 473 al mes para operación. El resultado compara cada desembolso con el límite y la disponibilidad acumulada con el costo planificado, sin afirmar conocer la caja real de la empresa.</p>
+      <div role="status" className="rounded-lg border border-slate-200 bg-white p-4 text-sm leading-relaxed"><p className="font-semibold text-slate-900">Cobertura del plan: {reconciliation.covered ? 'los fondos acumulados cubren la línea base cada semana.' : 'se requiere ajustar los desembolsos.'}</p><p className="mt-2 text-slate-700">{reconciliation.breaches === null ? 'Sin límite numérico válido. Ingrese una capacidad para volver a calcular el escenario.' : reconciliation.breaches.length ? `El límite ingresado se excede en ${reconciliation.breaches.map(item => `S${item.week} (${formatCost(item.gapCents)} adicionales)`).join(', ')}. Adelantar o fraccionar los fondos requiere revisión y aprobación de gerencia.` : 'Conciliación completa en el escenario mostrado: los cuatro desembolsos se ajustan al límite semanal y los fondos acumulados cubren la línea base. Aprobación académica SIM-AC-001; no representa caja real confirmada.'}</p></div>
+      <div className="overflow-x-auto rounded-lg border border-slate-200 bg-white"><table className="w-full min-w-[600px] text-left text-sm"><caption className="sr-only">Liberaciones propuestas de financiamiento propio</caption><thead className="bg-slate-50"><tr><th scope="col" className="p-3">Liberación / finalidad</th><th scope="col" className="p-3">Inicio del periodo</th><th scope="col" className="p-3 text-right">Desembolso</th><th scope="col" className="p-3 text-right">Contra límite</th></tr></thead><tbody className="divide-y divide-slate-100">{releaseWeeks.map((index, i) => <tr key={index}><th scope="row" className="p-3 font-medium">{weeks[index].label} · {periodLabels[i]}</th><td className="p-3">{formatDate(weeks[index].start)}</td><td className="whitespace-nowrap p-3 text-right tabular-nums">{formatCost(weeks[index].fundingCents)}</td><td className="p-3 text-right">{!capacityValid ? 'Sin límite' : weeks[index].fundingCents <= Math.round(capacityValue * 100) ? 'Dentro del límite' : 'Excede el límite'}</td></tr>)}</tbody></table></div>
+      <p className="text-xs leading-relaxed text-slate-600">Operación: se requiere además S/ 473 al mes durante 12 meses (S/ 5,676), desde la activación. Esa provisión ya está separada de la capacidad libre semanal del escenario y no se vuelve a sumar a la curva de implementación.</p>
     </section>
   </section>;
 }

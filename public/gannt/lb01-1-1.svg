@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1238" viewBox="0 0 1900 1238" role="img" aria-labelledby="title desc">
+<title id="title">1.1 · Gestión del proyecto documentada</title><desc id="desc">Cronograma académico simulado LB-01-SIM; 4 de enero a 24 de marzo de 2027; lunes a viernes, 8 horas por día.</desc>
+<rect width="1900" height="1238" fill="#fff"/>
+<style>text{font-family:Inter,Arial,sans-serif;fill:#334155}.title{font-size:25px;font-weight:700;fill:#0f172a}.small{font-size:13px}.row{font-size:14px}.date{font-size:12px;fill:#64748b}</style>
+<text x="28" y="40" class="title">1.1 · Gestión del proyecto documentada</text>
+<text x="28" y="68" class="row">SIMULACIÓN ACADÉMICA · LB-01-SIM · 04 ene – 24 mar 2027 · 58 días hábiles · 120 actividades</text>
+<text x="28" y="96" class="small">Azul: holgura total 0. Teal: holgura positiva. Fechas consolidadas con restricciones de inicio y precedencias.</text>
+<rect x="650" y="115" width="100" height="1106" fill="#eff6ff"/>
+<text x="658" y="137" class="small">S1 · 04/01</text>
+<rect x="750" y="115" width="100" height="1106" fill="#f8fafc"/>
+<text x="758" y="137" class="small">S2 · 11/01</text>
+<rect x="850" y="115" width="100" height="1106" fill="#eff6ff"/>
+<text x="858" y="137" class="small">S3 · 18/01</text>
+<rect x="950" y="115" width="100" height="1106" fill="#f8fafc"/>
+<text x="958" y="137" class="small">S4 · 25/01</text>
+<rect x="1050" y="115" width="100" height="1106" fill="#eff6ff"/>
+<text x="1058" y="137" class="small">S5 · 01/02</text>
+<rect x="1150" y="115" width="100" height="1106" fill="#f8fafc"/>
+<text x="1158" y="137" class="small">S6 · 08/02</text>
+<rect x="1250" y="115" width="100" height="1106" fill="#eff6ff"/>
+<text x="1258" y="137" class="small">S7 · 15/02</text>
+<rect x="1350" y="115" width="100" height="1106" fill="#f8fafc"/>
+<text x="1358" y="137" class="small">S8 · 22/02</text>
+<rect x="1450" y="115" width="100" height="1106" fill="#eff6ff"/>
+<text x="1458" y="137" class="small">S9 · 01/03</text>
+<rect x="1550" y="115" width="100" height="1106" fill="#f8fafc"/>
+<text x="1558" y="137" class="small">S10 · 08/03</text>
+<rect x="1650" y="115" width="100" height="1106" fill="#eff6ff"/>
+<text x="1658" y="137" class="small">S11 · 15/03</text>
+<rect x="1750" y="115" width="60" height="1106" fill="#f8fafc"/>
+<text x="1758" y="137" class="small">S12 · 22/03</text>
+<line x1="20" x2="1840" y1="196" y2="196" stroke="#e2e8f0"/>
+<text x="28" y="164" class="row">A1.1.1.1 · Reunir con gerencia: objetivo y alcance</text>
+<rect x="650" y="152" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="190" class="date">2027-01-04 → 2027-01-04 · Inicio condicionado por calendario</text>
+<line x1="20" x2="1840" y1="242" y2="242" stroke="#e2e8f0"/>
+<text x="28" y="210" class="row">A1.1.1.2 · Identificar interesados y roles</text>
+<rect x="670" y="198" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="236" class="date">2027-01-05 → 2027-01-05 · FS</text>
+<line x1="20" x2="1840" y1="288" y2="288" stroke="#e2e8f0"/>
+<text x="28" y="256" class="row">A1.1.1.3 · Redactar el acta de constitución</text>
+<rect x="690" y="244" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="282" class="date">2027-01-06 → 2027-01-06 · FS</text>
+<line x1="20" x2="1840" y1="334" y2="334" stroke="#e2e8f0"/>
+<text x="28" y="302" class="row">A1.1.1.4 · Obtener la firma de gerencia</text>
+<rect x="710" y="290" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="328" class="date">2027-01-07 → 2027-01-07 · FS</text>
+<line x1="20" x2="1840" y1="380" y2="380" stroke="#e2e8f0"/>
+<text x="28" y="348" class="row">A1.1.2.1.1 · Listar actividades de los paquetes</text>
+<rect x="730" y="336" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="374" class="date">2027-01-08 → 2027-01-08 · FS</text>
+<line x1="20" x2="1840" y1="426" y2="426" stroke="#e2e8f0"/>
+<text x="28" y="394" class="row">A1.1.2.1.2 · Estimar duraciones y dependencias</text>
+<rect x="750" y="382" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="420" class="date">2027-01-11 → 2027-01-11 · FS</text>
+<line x1="20" x2="1840" y1="472" y2="472" stroke="#e2e8f0"/>
+<text x="28" y="440" class="row">A1.1.2.1.3 · Fijar hitos y ruta crítica</text>
+<rect x="770" y="428" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="466" class="date">2027-01-12 → 2027-01-12 · FS</text>
+<line x1="20" x2="1840" y1="518" y2="518" stroke="#e2e8f0"/>
+<text x="28" y="486" class="row">A1.1.2.1.4 · Presentar y aprobar cronograma</text>
+<rect x="790" y="474" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="512" class="date">2027-01-13 → 2027-01-13 · FS</text>
+<line x1="20" x2="1840" y1="564" y2="564" stroke="#e2e8f0"/>
+<text x="28" y="532" class="row">A1.1.2.2.1 · Estimar costos por paquete</text>
+<rect x="750" y="520" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="558" class="date">2027-01-11 → 2027-01-11 · FS</text>
+<line x1="20" x2="1840" y1="610" y2="610" stroke="#e2e8f0"/>
+<text x="28" y="578" class="row">A1.1.2.2.2 · Incluir reserva para imprevistos</text>
+<rect x="770" y="566" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="604" class="date">2027-01-12 → 2027-01-12 · FS · SS</text>
+<line x1="20" x2="1840" y1="656" y2="656" stroke="#e2e8f0"/>
+<text x="28" y="624" class="row">A1.1.2.2.3 · Consolidar y aprobar presupuesto</text>
+<rect x="790" y="612" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="650" class="date">2027-01-13 → 2027-01-13 · FS · SS</text>
+<line x1="20" x2="1840" y1="702" y2="702" stroke="#e2e8f0"/>
+<text x="28" y="670" class="row">A1.1.2.3.1 · Identificar riesgos</text>
+<rect x="730" y="658" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="696" class="date">2027-01-08 → 2027-01-08 · FS</text>
+<line x1="20" x2="1840" y1="748" y2="748" stroke="#e2e8f0"/>
+<text x="28" y="716" class="row">A1.1.2.3.2 · Evaluar probabilidad e impacto</text>
+<rect x="750" y="704" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="742" class="date">2027-01-11 → 2027-01-11 · FS</text>
+<line x1="20" x2="1840" y1="794" y2="794" stroke="#e2e8f0"/>
+<text x="28" y="762" class="row">A1.1.2.3.3 · Definir respuestas y responsables</text>
+<rect x="770" y="750" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="788" class="date">2027-01-12 → 2027-01-12 · FS</text>
+<line x1="20" x2="1840" y1="840" y2="840" stroke="#e2e8f0"/>
+<text x="28" y="808" class="row">A1.1.2.4.1 · Elaborar matriz de interesados</text>
+<rect x="730" y="796" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="834" class="date">2027-01-08 → 2027-01-08 · FS</text>
+<line x1="20" x2="1840" y1="886" y2="886" stroke="#e2e8f0"/>
+<text x="28" y="854" class="row">A1.1.2.4.2 · Definir frecuencia y medios</text>
+<rect x="750" y="842" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="880" class="date">2027-01-11 → 2027-01-11 · FS</text>
+<line x1="20" x2="1840" y1="932" y2="932" stroke="#e2e8f0"/>
+<text x="28" y="900" class="row">A1.1.2.4.3 · Validar plan de comunicaciones</text>
+<rect x="770" y="888" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="926" class="date">2027-01-12 → 2027-01-12 · FS</text>
+<line x1="20" x2="1840" y1="978" y2="978" stroke="#e2e8f0"/>
+<text x="28" y="946" class="row">A1.1.3.1 · Medir el avance semanal</text>
+<rect x="810" y="934" width="980.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="972" class="date">2027-01-14 → 2027-03-23 · FS</text>
+<line x1="20" x2="1840" y1="1024" y2="1024" stroke="#e2e8f0"/>
+<text x="28" y="992" class="row">A1.1.3.2 · Elaborar y enviar informe de avance</text>
+<rect x="830" y="980" width="960.0" height="22" rx="4" fill="#2563eb"/>
+<text x="650" y="1018" class="date">2027-01-15 → 2027-03-23 · SS</text>
+<line x1="20" x2="1840" y1="1070" y2="1070" stroke="#e2e8f0"/>
+<text x="28" y="1038" class="row">A1.1.3.3 · Registrar y aprobar cambios</text>
+<rect x="930" y="1026" width="860.0" height="22" rx="4" fill="#2563eb"/>
+<text x="650" y="1064" class="date">2027-01-22 → 2027-03-23 · SS+5d</text>
+<line x1="20" x2="1840" y1="1116" y2="1116" stroke="#e2e8f0"/>
+<text x="28" y="1084" class="row">A1.1.4.1 · Comparar resultados con objetivo SMART</text>
+<rect x="1790" y="1072" width="5.0" height="22" rx="4" fill="#2563eb"/>
+<text x="650" y="1110" class="date">2027-03-24 → 2027-03-24 · FS · FS</text>
+<line x1="20" x2="1840" y1="1162" y2="1162" stroke="#e2e8f0"/>
+<text x="28" y="1130" class="row">A1.1.4.2 · Recoger lecciones aprendidas</text>
+<rect x="1795.0" y="1118" width="5.0" height="22" rx="4" fill="#2563eb"/>
+<text x="650" y="1156" class="date">2027-03-24 → 2027-03-24 · FS</text>
+<line x1="20" x2="1840" y1="1208" y2="1208" stroke="#e2e8f0"/>
+<text x="28" y="1176" class="row">A1.1.4.3 · Elaborar y entregar informe final</text>
+<rect x="1800.0" y="1164" width="10.0" height="22" rx="4" fill="#2563eb"/>
+<text x="650" y="1202" class="date">2027-03-24 → 2027-03-24 · FS</text>
+</svg>

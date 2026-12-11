@@ -1,5 +1,6 @@
 import Image from "next/image";
 import ScheduleBaseline from "./ScheduleBaseline";
+import ProjectDetails from "./ProjectDetails";
 import schedule from "../data/project-schedule.json";
 
 const actionClass = "inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-300 hover:bg-blue-50 hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600";
@@ -35,7 +36,7 @@ function ScheduleFigure({ chart }: { chart: ScheduleImage }) {
       </a>
       <figcaption className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 bg-slate-50 px-4 py-3 sm:px-5">
         <p className="text-sm leading-relaxed text-slate-600">
-          Elaborado en <span className="font-semibold text-slate-800">{schedule.software}</span>.
+          Fuente de planificación: <span className="font-semibold text-slate-800">{schedule.software}</span>. Figuras vigentes: consolidación académica LB-01-SIM.
           {" "}
           <a
             href={schedule.sourceUrl}
@@ -74,7 +75,7 @@ export default function ProjectSchedule() {
           </span>
         </div>
         <p className="max-w-3xl text-base leading-relaxed text-slate-600">
-          Diagrama de Gantt general y detalle de las ocho fases de Inversiones Guido. El cronograma se elaboró en ProjectLibre y los archivos del proyecto se encuentran en la carpeta de Google Drive.
+          Gantt consolidado LB-01-SIM del escenario académico: ocho fases, 120 actividades y cierre al 24 de marzo de 2027. Las nuevas figuras aplican las duraciones, precedencias y restricciones de inicio documentadas; los archivos originales de ProjectLibre se conservan como antecedentes en Drive.
         </p>
         <a
           href={schedule.sourceUrl}
@@ -111,8 +112,9 @@ export default function ProjectSchedule() {
           <p className="mt-2 text-base leading-relaxed text-slate-600">{schedule.general.description}</p>
         </div>
         <ScheduleFigure chart={schedule.general} />
+        <ProjectDetails title="Ver Gantt general original como antecedente"><ScheduleFigure chart={schedule.general.original} /></ProjectDetails>
         <p className="border-l-2 border-slate-300 pl-4 text-sm leading-relaxed text-slate-600">
-          Periodo del gráfico general: 4 de enero al 24 de marzo de 2027. Las capturas históricas de 1.5 y 1.6 muestran noviembre/diciembre de 2026. El archivo actualizado ya sitúa ambas fases en 2027; la fecha de fin de 1.6 sigue pendiente de conciliación. Consulta el registro de aprobación de la línea base antes de usar esas capturas como referencia vigente.
+          Conciliación cerrada en SIM-AC-001: la referencia vigente es LB-01-SIM, del 4 de enero al 24 de marzo de 2027. Las capturas originales se conservan como antecedentes desplegables. Las fechas consolidadas de 1.5 y 1.6 y el cierre técnico/administrativo se documentan en la línea base superior.
         </p>
       </section>
 
@@ -134,6 +136,7 @@ export default function ProjectSchedule() {
                   </div>
                 </div>
                 <ScheduleFigure chart={phase} />
+                <ProjectDetails title={`Ver captura original de ${phase.code} como antecedente`}><ScheduleFigure chart={phase.original} /></ProjectDetails>
               </section>
             );
           })}

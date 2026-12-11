@@ -42,7 +42,7 @@
       {
         "label": "Causa directa 2",
         "text": "Conectividad y equipamiento insuficientes para una operación integrada.",
-        "validation": "Por validar en visita técnica",
+        "validation": "Supuesto del diagnóstico académico SIM-01",
         "children": [
           {
             "label": "Causa indirecta 2.1",
@@ -50,14 +50,14 @@
           },
           {
             "label": "Causa indirecta 2.2",
-            "text": "Capacidad de Internet y enlace entre áreas pendientes de diagnóstico técnico."
+            "text": "Conectividad actual insuficiente para la integración requerida, según el supuesto de diagnóstico SIM-01."
           }
         ]
       },
       {
         "label": "Causa directa 3",
         "text": "Coordinación y control operativo poco estandarizados.",
-        "validation": "Por validar con responsables",
+        "validation": "Supuesto de organización del escenario SIM-01",
         "children": [
           {
             "label": "Causa indirecta 3.1",
@@ -66,7 +66,7 @@
         ]
       }
     ],
-    "note": "Síntesis del diagnóstico del blog. Las causas de conectividad, equipamiento y procedimientos requieren validación; los efectos son riesgos analizados, no pérdidas cuantificadas."
+    "note": "Modelo causal académico SIM-01. La entrevista y las fotografías aportan contexto; la insuficiencia técnica y los efectos económicos se asumen para el ejercicio y no se presentan como mediciones reales."
   },
   "objective": {
     "title": "Árbol de objetivos",
@@ -133,7 +133,7 @@
         ]
       }
     ],
-    "note": "Meta de la intervención propuesta. Las 12 semanas y el 100 % de cobertura se validarán con el diagnóstico, el presupuesto y la gerencia. El trabajo académico evalúa su factibilidad."
+    "note": "Meta del escenario SIM-01: dos puestos y ocho puntos de red, con cobertura del 100 % de los puestos definidos y aceptación técnica al 23/03/2027; cierre administrativo el 24/03/2027."
   },
   "alternatives": [
     {
@@ -143,7 +143,7 @@
       "includes": "Adecuaciones de red, revisión de equipos, formatos de registro y capacitación.",
       "advantage": "Permite atender el orden operativo aprovechando recursos disponibles.",
       "limitation": "La coordinación entre áreas continúa dependiendo del intercambio y conciliación de archivos.",
-      "cost": "Equipos, adecuaciones y capacitación por cotizar."
+      "cost": "Escenario simulado: S/ 10,500.00 de implementación y S/ 350.00/mes de operación. Evaluación completa en 7.2."
     },
     {
       "id": "A2",
@@ -152,7 +152,7 @@
       "includes": "Servidor, switches, cableado, UPS, copias de seguridad y conectividad entre locales si corresponde.",
       "advantage": "Permite administrar localmente la infraestructura y los recursos compartidos.",
       "limitation": "Requiere mantenimiento del servidor, protección física y recuperación ante fallos.",
-      "cost": "Servidor, instalación, energía, soporte y reposición por cotizar."
+      "cost": "Escenario simulado: S/ 21,800.00 de implementación y S/ 550.00/mes de operación. Evaluación completa en 7.2."
     },
     {
       "id": "A3",
@@ -161,51 +161,84 @@
       "includes": "Red, Internet, puestos de trabajo, UPS y contratación y configuración de servicios compatibles.",
       "advantage": "Se ajusta al acceso desde almacén y tienda mediante servicios compartidos.",
       "limitation": "Depende de Internet, condiciones del proveedor y una correcta gestión de accesos y datos.",
-      "cost": "Equipos e instalación, suscripciones, Internet y soporte por cotizar."
+      "cost": "Escenario simulado: S/ 17,006.00 de implementación y S/ 473.00/mes de operación. Evaluación completa en 7.2."
     }
   ],
   "criteria": [
     {
       "name": "Comunicación almacén–tienda",
-      "values": ["Intercambio de registros y conciliación.", "Red y enlace entre áreas por diseñar.", "Acceso desde ambas áreas mediante Internet."]
+      "values": [
+        "Intercambio de registros y conciliación.",
+        "Red y enlace entre áreas por diseñar.",
+        "Acceso desde ambas áreas mediante Internet."
+      ]
     },
     {
       "name": "Registro de inventario y ventas",
-      "values": ["Formatos y herramientas actuales ordenados.", "Herramientas existentes compatibles por configurar.", "Servicio comercial compatible por verificar y configurar."]
+      "values": [
+        "Formatos y herramientas actuales ordenados.",
+        "Herramientas existentes compatibles por configurar.",
+        "Servicio comercial compatible por verificar y configurar."
+      ]
     },
     {
       "name": "Soporte a la facturación",
-      "values": ["Mantener y revisar el mecanismo de emisión existente.", "Verificar compatibilidad con el mecanismo de emisión.", "Verificar el servicio de emisión electrónica y sus autorizaciones."]
+      "values": [
+        "Mantener y revisar el mecanismo de emisión existente.",
+        "Verificar compatibilidad con el mecanismo de emisión.",
+        "Verificar el servicio de emisión electrónica y sus autorizaciones."
+      ]
     },
     {
       "name": "Continuidad operativa",
-      "values": ["Respaldos y recuperación de archivos por definir.", "Servidor, UPS, copias y recuperación bajo gestión local.", "Internet, UPS y continuidad del servicio contratada por evaluar."]
+      "values": [
+        "Respaldos y recuperación de archivos por definir.",
+        "Servidor, UPS, copias y recuperación bajo gestión local.",
+        "Internet, UPS y continuidad del servicio contratada por evaluar."
+      ]
     },
     {
       "name": "Mantenimiento y seguridad",
-      "values": ["Equipos y registros bajo gestión interna.", "Servidor, red, accesos y respaldos con soporte especializado.", "Responsabilidades compartidas entre empresa y proveedor."]
+      "values": [
+        "Equipos y registros bajo gestión interna.",
+        "Servidor, red, accesos y respaldos con soporte especializado.",
+        "Responsabilidades compartidas entre empresa y proveedor."
+      ]
     },
     {
       "name": "Evaluación económica",
-      "values": ["Cotizar adecuaciones y horas de operación.", "Cotizar inversión y mantenimiento de infraestructura propia.", "Cotizar inversión inicial y pagos recurrentes del servicio."]
+      "values": [
+        "S/ 10.500 inicial + S/ 350/mes; alternativa parcial.",
+        "S/ 21.800 inicial + S/ 550/mes; alternativa admitida.",
+        "S/ 17.006 inicial + S/ 473/mes; seleccionada en la simulación."
+      ]
     }
   ],
-  "recommendation": "Priorizar el estudio de A3 por su correspondencia con la propuesta de redes y cloud y el acceso desde almacén y tienda. La selección definitiva depende de cotizaciones, diagnóstico técnico, compatibilidad y capacidad de operación.",
+  "recommendation": "A3 seleccionada en la simulación SIM-01: 4,25/5 en la matriz ponderada y mayor VAN entre las alternativas que cubren el alcance. Mantiene S/ 17.006 de implementación y S/ 473 mensuales de operación.",
   "axes": [
     {
       "title": "Conectividad y equipos",
       "means": "Infraestructura dimensionada para los puestos y espacios de trabajo.",
-      "actions": ["Levantar el plano, las distancias, el acceso a Internet y el inventario de equipos.", "Cotizar cableado, switches, puntos de acceso, puestos y respaldo eléctrico."]
+      "actions": [
+        "Levantar el plano, las distancias, el acceso a Internet y el inventario de equipos.",
+        "Cotizar cableado, switches, puntos de acceso, puestos y respaldo eléctrico."
+      ]
     },
     {
       "title": "Servicios cloud y facturación",
       "means": "Servicios existentes compatibles con los registros y el mecanismo de emisión electrónica.",
-      "actions": ["Comparar proveedores, costos recurrentes, soporte, exportación de datos y condiciones de continuidad.", "Validar con el proveedor el registro de inventario, ventas y comprobantes, junto con los permisos aplicables."]
+      "actions": [
+        "Comparar proveedores, costos recurrentes, soporte, exportación de datos y condiciones de continuidad.",
+        "Validar con el proveedor el registro de inventario, ventas y comprobantes, junto con los permisos aplicables."
+      ]
     },
     {
       "title": "Procesos y personas",
       "means": "Procedimientos claros y responsables preparados para operar la propuesta.",
-      "actions": ["Definir responsables de entradas, salidas, ventas, conciliación y administración de accesos.", "Planificar capacitación y pruebas de registro, conectividad, respaldo y recuperación."]
+      "actions": [
+        "Definir responsables de entradas, salidas, ventas, conciliación y administración de accesos.",
+        "Planificar capacitación y pruebas de registro, conectividad, respaldo y recuperación."
+      ]
     }
   ]
 }

@@ -80,7 +80,7 @@ export default function ProjectAnalysis() {
           <a className={linkStyle} href="#analisis-economico">Costos y beneficios</a>
         </nav>
         <p className="max-w-3xl border-l-2 border-blue-300 pl-4 text-sm leading-relaxed text-slate-600">
-          Base del análisis: diagnóstico empresarial y evidencias del blog. La <a href="#primera-entrevista" className="font-semibold text-blue-700 underline underline-offset-4">primera entrevista</a> aporta la trayectoria familiar y los retos logísticos. La capacidad de red, los equipos y los procedimientos se contrastarán en el levantamiento técnico.
+          Base del análisis: diagnóstico empresarial y evidencias del blog. La <a href="#primera-entrevista" className="font-semibold text-blue-700 underline underline-offset-4">primera entrevista</a> aporta la trayectoria familiar y los retos logísticos. SIM-01 adopta dos puestos, ocho puntos de red y un local como supuestos técnicos; las fotos y la entrevista aportan contexto, sin presentarse como una medición de esas cantidades.
         </p>
       </header>
 
@@ -127,7 +127,7 @@ export default function ProjectAnalysis() {
             {[
               ["S · Específico", "Redes y servicios cloud para almacén, tienda y sus operaciones."],
               ["M · Medible", "100 % de los puestos definidos, con pruebas de conectividad y registro."],
-              ["A · Alcanzable", "Equipos y servicios existentes; capacidad y presupuesto por validar."],
+              ["A · Alcanzable", "Dos puestos, ocho puntos y presupuesto SIM-01 de S/ 17,006."],
               ["R · Relevante", "Atiende el registro fragmentado y la comunicación entre áreas."],
               ["T · Temporal", "12 semanas desde la aprobación del proyecto."],
             ].map(([label, text]) => <div key={label}><dt className="text-sm font-bold text-teal-950">{label}</dt><dd className="mt-1 text-sm leading-relaxed text-slate-700">{text}</dd></div>)}
@@ -151,7 +151,7 @@ export default function ProjectAnalysis() {
         <div className="grid gap-4 xl:grid-cols-3">
           {analysis.alternatives.map((alternative) => (
             <article key={alternative.id} className={`rounded-xl border p-5 ${alternative.id === "A3" ? "border-teal-300 bg-teal-50/60" : "border-slate-200 bg-white"}`}>
-              <p className="text-xs font-bold uppercase tracking-wider text-blue-700">{alternative.id} · {alternative.id === "A3" ? "Priorizar evaluación" : "Alternativa"}</p>
+              <p className="text-xs font-bold uppercase tracking-wider text-blue-700">{alternative.id} · {alternative.id === "A3" ? "Seleccionada · simulación" : "Alternativa"}</p>
               <h5 className="mt-2 text-lg font-bold text-slate-900">{alternative.name}</h5>
               <p className="mt-3 text-sm leading-relaxed text-slate-700">{alternative.description}</p>
               <div className="mt-4">

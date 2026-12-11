@@ -1,10 +1,11 @@
 'use client';
 
 import { useState } from 'react';
+import { formatProjectNumber } from '../lib/project-costs';
 import { baselineFinish, earnedSchedule, formatDate, plannedWeeks } from '../lib/project-baselines';
 import ProjectDetails, { projectActionClass, projectInputClass } from './ProjectDetails';
 
-const number = (value: number) => new Intl.NumberFormat('es-PE', { maximumFractionDigits: 2 }).format(value);
+const number = formatProjectNumber;
 
 export default function PerformanceControl() {
   const [es, setEs] = useState('4');
@@ -21,7 +22,7 @@ export default function PerformanceControl() {
     { title: 'Duración total pronosticada', formula: 'EAC(t) = AT + (PD − ES) / SPI(t)', value: result?.forecast ? `${number(result.forecast)} semanas` : 'Sin pronóstico', detail: 'Equivale a PD / SPI(t), suponiendo que el ritmo observado se mantiene hasta terminar.' },
   ];
   return <section id="control-desempeno" aria-labelledby="control-desempeno-titulo" className="min-w-0 scroll-mt-24 space-y-6">
-    <header><p className="text-xs font-bold uppercase tracking-wider text-blue-700">Monitoreo y control · fase 1.1</p><h2 id="control-desempeno-titulo" className="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Control de Desempeño</h2><p className="mt-3 max-w-3xl leading-relaxed text-slate-600">Simulador de Cronograma Ganado (Earned Schedule, ES). Compara el tiempo del trabajo realmente ganado con el tiempo transcurrido, ambos en semanas. Los valores iniciales son un ejemplo didáctico, no un reporte de ejecución de Inversiones Guido.</p></header>
+    <header><p className="text-xs font-bold uppercase tracking-wider text-blue-700">Monitoreo y control · fase 1.1</p><h2 id="control-desempeno-titulo" className="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Control de Desempeño</h2><p className="mt-3 max-w-3xl leading-relaxed text-slate-600">Simulador de Cronograma Ganado (Earned Schedule, ES). Compara el tiempo del trabajo realmente ganado con el tiempo transcurrido, ambos en semanas. Corte simulado S5: ES = 4 y AT = 5. Los resultados son ficticios y permiten aplicar las reglas de control de SIM-01; no describen una ejecución real de la empresa.</p></header>
     <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 sm:p-5">
       <fieldset><legend className="text-lg font-bold text-slate-900">Simular un corte de seguimiento</legend><div className="mt-4 grid gap-4 sm:grid-cols-3">
         <label htmlFor="cronograma-ganado" className="text-sm font-semibold text-slate-800">ES · semanas ganadas<input id="cronograma-ganado" type="number" inputMode="decimal" min="0" max={plannedWeeks} step="0.1" value={es} onChange={event => setEs(event.target.value)} aria-invalid={!validEs} aria-describedby="simulador-ayuda" className={`mt-2 ${projectInputClass}`} /></label>

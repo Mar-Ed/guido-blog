@@ -2,16 +2,32 @@
   "title": "Diagramas de red del proyecto",
   "description": "Lectura del documento EDT de Inversiones Guido: una vista general y las ocho fases de la propuesta de redes y servicios cloud. Cada lámina conserva el gráfico del PDF y cuenta con un análisis de sus actividades y dependencias.",
   "legend": [
-    { "code": "FS", "name": "Final a inicio", "description": "La actividad sucesora puede iniciar cuando finaliza su predecesora. Es la relación por defecto del documento." },
-    { "code": "SS", "name": "Inicio a inicio", "description": "El inicio de la sucesora depende del inicio de su predecesora; permite programar trabajo solapado." },
-    { "code": "FF", "name": "Final a final", "description": "La finalización de la sucesora depende de la finalización de su predecesora." },
-    { "code": "+n d", "name": "Desfase en días hábiles", "description": "Añade una espera a la relación indicada. Los nodos de borde discontinuo identifican actividades de otras fases." }
+    {
+      "code": "FS",
+      "name": "Final a inicio",
+      "description": "La actividad sucesora puede iniciar cuando finaliza su predecesora. Es la relación por defecto del documento."
+    },
+    {
+      "code": "SS",
+      "name": "Inicio a inicio",
+      "description": "El inicio de la sucesora depende del inicio de su predecesora; permite programar trabajo solapado."
+    },
+    {
+      "code": "FF",
+      "name": "Final a final",
+      "description": "La finalización de la sucesora depende de la finalización de su predecesora."
+    },
+    {
+      "code": "+n d",
+      "name": "Desfase en días hábiles",
+      "description": "Añade una espera a la relación indicada. Los nodos de borde discontinuo identifican actividades de otras fases."
+    }
   ],
   "reviewPoints": [
-    "El gráfico general resume la secuencia entre fases; los detalles incluyen relaciones SS y FF. Sus vínculos deben conciliarse con ProjectLibre para confirmar los solapamientos y fechas.",
-    "Los desfases FS+5d de adquisiciones y SS+2d de cableado están dibujados en el PDF. Su aplicación al calendario requiere validar plazos de proveedores y organización del trabajo.",
-    "La ruta crítica y las holguras requieren duraciones, calendarios y relaciones completas. El PDF permite revisar precedencias; esos resultados se contrastan con el Gantt.",
-    "Las 120 actividades corresponden a las fases 1.1 a 1.8. Los nodos externos se muestran como referencias de dependencia y no se suman nuevamente."
+    "SIM-01 adopta LB-01-SIM como calendario vigente: 58 días hábiles, con aceptación técnica el 23/03/2027 y cierre administrativo el 24/03/2027.",
+    "FS+5d en adquisiciones y SS+2d en cableado se conservan como supuestos de espera y solapamiento del ejercicio.",
+    "La tabla CPM consolida duraciones, relaciones y restricciones de inicio de las 120 actividades; las figuras LB-01-SIM y el flujo semanal utilizan ese mismo conjunto de datos.",
+    "El PDF y las capturas originales se conservan como antecedentes. Sus fechas anteriores no sustituyen el Gantt consolidado de la simulación."
   ],
   "slides": [
     {

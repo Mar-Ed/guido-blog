@@ -13,7 +13,7 @@ function SourceLink({ source }: { source: string }) {
     <a href={reference.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center font-semibold text-blue-700 underline underline-offset-4">
       Referencia comercial<span className="sr-only">: {reference.name} (abre en otra pestaña)</span>
     </a>
-  ) : <span className="text-slate-600">Supuesto por cotizar</span>;
+  ) : <span className="text-slate-600">Supuesto académico adoptado</span>;
 }
 
 export default function ProjectCostEstimate() {
@@ -25,10 +25,10 @@ export default function ProjectCostEstimate() {
   return (
     <section id="estimacion-costos" aria-labelledby="estimacion-costos-titulo" className="scroll-mt-24 space-y-5 border-t border-slate-200 pt-8">
       <header>
-        <p className="text-xs font-bold uppercase tracking-wider text-blue-700">Presupuesto referencial · alternativa A3</p>
+        <p className="text-xs font-bold uppercase tracking-wider text-blue-700">Presupuesto académico simulado · alternativa A3</p>
         <h4 id="estimacion-costos-titulo" className="mt-2 text-xl font-bold text-slate-900">7.3. Estimación de costos del proyecto</h4>
         <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-600">
-          Redes, puestos operativos y servicios cloud para conectar almacén y tienda de Guido. La estimación comprende las ocho fases del cronograma y doce meses de operación. Importes propuestos, pendientes de diagnóstico y cotizaciones.
+          Redes, puestos operativos y servicios cloud para conectar almacén y tienda de Guido. La estimación comprende las ocho fases del cronograma y doce meses de operación. SIM-01 adopta los importes referenciales como presupuesto del ejercicio; no son cotizaciones ni gastos reales.
         </p>
       </header>
 
@@ -46,7 +46,7 @@ export default function ProjectCostEstimate() {
             </select>
           </div>
         </div>
-        <p id="reutilizacion-ayuda" className="mt-2 text-sm leading-relaxed text-slate-600">La reutilización requiere verificar estado, licencias y compatibilidad. La reserva propuesta de 10 % debe validarse con los riesgos del proyecto.</p>
+        <p id="reutilizacion-ayuda" className="mt-2 text-sm leading-relaxed text-slate-600">El caso base compra dos computadoras e incluye una reserva total de 10 %. La reutilización es una variante simulada que asume equipos compatibles; la reserva se distribuye en contingencia y gestión según el registro de riesgos.</p>
       </fieldset>
 
       <div aria-live="polite" aria-atomic="true" className="grid gap-4 xl:grid-cols-3">
@@ -93,8 +93,8 @@ export default function ProjectCostEstimate() {
           </table>
         </div>
         <p className="text-sm leading-relaxed text-slate-600">Total directo {formatCost(estimate.directCents)} + reserva {formatCost(estimate.contingencyCents)} = presupuesto de implementación {formatCost(estimate.initialCents)}. Las suscripciones están en la operación mensual.</p>
-        <a href={budget.scheduleReference} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-sm font-semibold text-blue-700 underline underline-offset-4">Consultar las fases y duraciones de la conversación compartida en Claude<span className="sr-only"> (abre en otra pestaña)</span></a>
-        <p className="text-sm leading-relaxed text-slate-600">Esa conversación aporta duraciones estimadas, no un presupuesto. Las horas y tarifas de esta sección son supuestos propios; los documentos adjuntos originales no se muestran en el enlace compartido.</p>
+        <a href={budget.scheduleReference} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-sm font-semibold text-blue-700 underline underline-offset-4">Consultar el antecedente de estimación en Claude<span className="sr-only"> (abre en otra pestaña)</span></a>
+        <p className="text-sm leading-relaxed text-slate-600">Esa conversación es un antecedente. LB-01-SIM consolida las ventanas vigentes y conserva el esfuerzo de 132 horas-persona. Los montos y horas de esta sección son supuestos del caso académico.</p>
       </BudgetDetails>
 
       <BudgetDetails title="Ver cantidades y costos de equipos y materiales">
@@ -124,7 +124,7 @@ export default function ProjectCostEstimate() {
 
       <CostBaseline estimate={estimate} />
 
-      <BudgetDetails title="Ver fuentes, supuestos y costos pendientes de validar">
+      <BudgetDetails title="Ver referencias y supuestos adoptados de SIM-01">
         <p className="text-sm leading-relaxed text-slate-600">Consulta de referencias: {budget.reviewedAt}. Son precios publicados en las páginas consultadas, sujetos a cambios, stock y condiciones; no constituyen cotizaciones vigentes ni una selección de proveedor. Los demás importes son asignaciones de planificación.</p>
         <ul className="space-y-4">{budget.sources.map((source) => <li key={source.id} className="border-l-2 border-blue-200 pl-4"><a href={source.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-sm font-semibold text-blue-700 underline underline-offset-4">{source.name}<span className="sr-only"> (abre en otra pestaña)</span></a><p className="text-sm leading-relaxed text-slate-700">{source.detail}</p></li>)}</ul>
         <h5 className="font-bold text-slate-900">Supuestos del presupuesto</h5>
@@ -132,7 +132,7 @@ export default function ProjectCostEstimate() {
         <p className="border-l-2 border-amber-400 pl-4 text-sm leading-relaxed text-slate-700"><strong>Costos fuera del alcance estimado:</strong> {budget.exclusions}</p>
       </BudgetDetails>
 
-      <p className="max-w-3xl text-sm leading-relaxed text-slate-600">Esta estimación permite planificar el desembolso de A3. El VAN, la relación B/C y el análisis de costo-efectividad siguen pendientes de medir beneficios, costos incrementales y resultados comparables.</p>
+      <p className="max-w-3xl text-sm leading-relaxed text-slate-600">SIM-01 cierra el presupuesto y el desembolso de A3. El apartado 7.2 presenta VAN, beneficio/costo, costo-efectividad y sensibilidad calculados con supuestos académicos explícitos. Los controles permiten explorar variantes de ese caso base.</p>
     </section>
   );
 }

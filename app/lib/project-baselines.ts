@@ -1,4 +1,5 @@
 import source from '../data/baseline-schedule.json';
+import simulation from '../data/project-simulation.json';
 import { estimateProjectCosts } from './project-costs';
 
 export const baselineStart = source.start;
@@ -46,10 +47,12 @@ export const reportWeeks = Array.from({ length: plannedWeeks }, (_, i) => {
 });
 
 export function formatDate(date: string): string {
-  return new Intl.DateTimeFormat('es-PE', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(readDate(date));
+  const months = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  const [year, month, day] = date.split('-');
+  return `${day} ${months[Number(month) - 1]} ${year}`;
 }
 
-export type BaselineActivity = { code: string; label: string; phase: string; duration: number; sourceStart: string; sourceFinish: string; source: string; predecessors: { code: string; type: string; lag: number }[] };
+export type BaselineActivity = { code: string; label: string; phase: string; duration: number; notBefore?: number; sourceStart: string; sourceFinish: string; source: string; predecessors: { code: string; type: string; lag: number }[] };
 
 function edgeOffset(predecessor: BaselineActivity, successor: BaselineActivity, relation: { type: string; lag: number }) {
   const offsets: Record<string, number> = { FS: predecessor.duration, SS: 0, FF: predecessor.duration - successor.duration, SF: -successor.duration };
@@ -61,7 +64,7 @@ export function calculateCpm(activities: BaselineActivity[] = source.activities)
   const byCode = new Map(activities.map(activity => [activity.code, activity]));
   if (byCode.size !== activities.length) throw new Error('Código de actividad duplicado.');
   for (const activity of activities) {
-    if (!Number.isFinite(activity.duration) || activity.duration < 0) throw new RangeError('Duración inválida.');
+    if (!Number.isFinite(activity.duration) || activity.duration < 0 || !Number.isFinite(activity.notBefore ?? 0) || (activity.notBefore ?? 0) < 0) throw new RangeError('Duración inválida.');
     for (const predecessor of activity.predecessors) {
       if (!byCode.has(predecessor.code) || !Number.isFinite(predecessor.lag)) throw new Error('Predecesora o desfase inválido.');
     }
@@ -73,7 +76,7 @@ export function calculateCpm(activities: BaselineActivity[] = source.activities)
     const ready = [...pending.values()].filter(activity => activity.predecessors.every(link => early.has(link.code)));
     if (!ready.length) throw new Error('La red contiene un ciclo de precedencias.');
     for (const activity of ready) {
-      const start = Math.max(0, ...activity.predecessors.map(link => early.get(link.code)! + edgeOffset(byCode.get(link.code)!, activity, link)));
+      const start = Math.max(activity.notBefore ?? 0, ...activity.predecessors.map(link => early.get(link.code)! + edgeOffset(byCode.get(link.code)!, activity, link)));
       early.set(activity.code, start);
       order.push(activity.code);
       pending.delete(activity.code);
@@ -97,7 +100,7 @@ export function calculateCpm(activities: BaselineActivity[] = source.activities)
 
 export type CostEstimate = ReturnType<typeof estimateProjectCosts>;
 
-export function splitReserve(estimate: CostEstimate, managementShare = 0) {
+export function splitReserve(estimate: CostEstimate, managementShare = simulation.managementReserveShare) {
   if (!Number.isFinite(managementShare) || managementShare < 0 || managementShare > 100) throw new RangeError('La distribución de la reserva debe estar entre 0 y 100 %.');
   const managementCents = Math.round(estimate.contingencyCents * managementShare / 100);
   const contingencyCents = estimate.contingencyCents - managementCents;
@@ -115,7 +118,7 @@ export function distributeCents(total: number, weights: number[]) {
   return amounts;
 }
 
-export function buildWeeklyPlan(estimate: CostEstimate = estimateProjectCosts(), managementShare = 0) {
+export function buildWeeklyPlan(estimate: CostEstimate = estimateProjectCosts(), managementShare = simulation.managementReserveShare) {
   const reserves = splitReserve(estimate, managementShare);
   const phases = estimate.phases.map(phase => {
     const windows = source.phaseWindows.filter(window => window.phase === phase.phase);

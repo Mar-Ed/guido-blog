@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="732" viewBox="0 0 1900 732" role="img" aria-labelledby="title desc">
+<title id="title">1.7 · Procedimientos y personal capacitado</title><desc id="desc">Cronograma académico simulado LB-01-SIM; 4 de enero a 24 de marzo de 2027; lunes a viernes, 8 horas por día.</desc>
+<rect width="1900" height="732" fill="#fff"/>
+<style>text{font-family:Inter,Arial,sans-serif;fill:#334155}.title{font-size:25px;font-weight:700;fill:#0f172a}.small{font-size:13px}.row{font-size:14px}.date{font-size:12px;fill:#64748b}</style>
+<text x="28" y="40" class="title">1.7 · Procedimientos y personal capacitado</text>
+<text x="28" y="68" class="row">SIMULACIÓN ACADÉMICA · LB-01-SIM · 04 ene – 24 mar 2027 · 58 días hábiles · 120 actividades</text>
+<text x="28" y="96" class="small">Azul: holgura total 0. Teal: holgura positiva. Fechas consolidadas con restricciones de inicio y precedencias.</text>
+<rect x="650" y="115" width="100" height="600" fill="#eff6ff"/>
+<text x="658" y="137" class="small">S1 · 04/01</text>
+<rect x="750" y="115" width="100" height="600" fill="#f8fafc"/>
+<text x="758" y="137" class="small">S2 · 11/01</text>
+<rect x="850" y="115" width="100" height="600" fill="#eff6ff"/>
+<text x="858" y="137" class="small">S3 · 18/01</text>
+<rect x="950" y="115" width="100" height="600" fill="#f8fafc"/>
+<text x="958" y="137" class="small">S4 · 25/01</text>
+<rect x="1050" y="115" width="100" height="600" fill="#eff6ff"/>
+<text x="1058" y="137" class="small">S5 · 01/02</text>
+<rect x="1150" y="115" width="100" height="600" fill="#f8fafc"/>
+<text x="1158" y="137" class="small">S6 · 08/02</text>
+<rect x="1250" y="115" width="100" height="600" fill="#eff6ff"/>
+<text x="1258" y="137" class="small">S7 · 15/02</text>
+<rect x="1350" y="115" width="100" height="600" fill="#f8fafc"/>
+<text x="1358" y="137" class="small">S8 · 22/02</text>
+<rect x="1450" y="115" width="100" height="600" fill="#eff6ff"/>
+<text x="1458" y="137" class="small">S9 · 01/03</text>
+<rect x="1550" y="115" width="100" height="600" fill="#f8fafc"/>
+<text x="1558" y="137" class="small">S10 · 08/03</text>
+<rect x="1650" y="115" width="100" height="600" fill="#eff6ff"/>
+<text x="1658" y="137" class="small">S11 · 15/03</text>
+<rect x="1750" y="115" width="60" height="600" fill="#f8fafc"/>
+<text x="1758" y="137" class="small">S12 · 22/03</text>
+<line x1="20" x2="1840" y1="196" y2="196" stroke="#e2e8f0"/>
+<text x="28" y="164" class="row">A1.7.1.1 · Revisar formatos actuales</text>
+<rect x="1390" y="152" width="40.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="190" class="date">2027-02-24 → 2027-02-25 · Inicio condicionado por calendario</text>
+<line x1="20" x2="1840" y1="242" y2="242" stroke="#e2e8f0"/>
+<text x="28" y="210" class="row">A1.7.1.2 · Diseñar el formato único</text>
+<rect x="1430" y="198" width="40.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="236" class="date">2027-02-26 → 2027-03-01 · FS</text>
+<line x1="20" x2="1840" y1="288" y2="288" stroke="#e2e8f0"/>
+<text x="28" y="256" class="row">A1.7.1.3 · Validar y aprobar el formato</text>
+<rect x="1470" y="244" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="282" class="date">2027-03-02 → 2027-03-02 · FS</text>
+<line x1="20" x2="1840" y1="334" y2="334" stroke="#e2e8f0"/>
+<text x="28" y="302" class="row">A1.7.2.1 · Definir responsables y pasos</text>
+<rect x="1430" y="290" width="40.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="328" class="date">2027-02-26 → 2027-03-01 · FS</text>
+<line x1="20" x2="1840" y1="380" y2="380" stroke="#e2e8f0"/>
+<text x="28" y="348" class="row">A1.7.2.2 · Definir la conciliación</text>
+<rect x="1470" y="336" width="40.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="374" class="date">2027-03-02 → 2027-03-03 · FS</text>
+<line x1="20" x2="1840" y1="426" y2="426" stroke="#e2e8f0"/>
+<text x="28" y="394" class="row">A1.7.2.3 · Redactar y aprobar procedimientos</text>
+<rect x="1510" y="382" width="40.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="420" class="date">2027-03-04 → 2027-03-05 · FS · FS</text>
+<line x1="20" x2="1840" y1="472" y2="472" stroke="#e2e8f0"/>
+<text x="28" y="440" class="row">A1.7.3.1 · Preparar materiales y sesiones</text>
+<rect x="1470" y="428" width="40.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="466" class="date">2027-03-02 → 2027-03-03 · FS</text>
+<line x1="20" x2="1840" y1="518" y2="518" stroke="#e2e8f0"/>
+<text x="28" y="486" class="row">A1.7.3.2 · Capacitar en POS, lectoras y cloud</text>
+<rect x="1510" y="474" width="40.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="512" class="date">2027-03-04 → 2027-03-05 · FS</text>
+<line x1="20" x2="1840" y1="564" y2="564" stroke="#e2e8f0"/>
+<text x="28" y="532" class="row">A1.7.3.3 · Práctica guiada y asistencia</text>
+<rect x="1550" y="520" width="60.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="558" class="date">2027-03-08 → 2027-03-10 · FS · FF</text>
+<line x1="20" x2="1840" y1="610" y2="610" stroke="#e2e8f0"/>
+<text x="28" y="578" class="row">A1.7.4.1 · Redactar guías rápidas</text>
+<rect x="1510" y="566" width="40.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="604" class="date">2027-03-04 → 2027-03-05 · FS</text>
+<line x1="20" x2="1840" y1="656" y2="656" stroke="#e2e8f0"/>
+<text x="28" y="624" class="row">A1.7.4.2 · Incluir qué hacer ante fallos</text>
+<rect x="1550" y="612" width="20.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="650" class="date">2027-03-08 → 2027-03-08 · FS</text>
+<line x1="20" x2="1840" y1="702" y2="702" stroke="#e2e8f0"/>
+<text x="28" y="670" class="row">A1.7.4.3 · Imprimir y entregar guías</text>
+<rect x="1570" y="658" width="40.0" height="22" rx="4" fill="#0f766e"/>
+<text x="650" y="696" class="date">2027-03-09 → 2027-03-10 · FS · FS</text>
+</svg>

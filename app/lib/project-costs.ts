@@ -52,8 +52,19 @@ export function estimateProjectCosts({
   };
 }
 
-const soles = new Intl.NumberFormat("es-PE", { style: "currency", currency: "PEN" });
+// Stable presentation across server and browser ICU/locale versions.
+export function formatProjectNumber(value: number, maximumFractionDigits = 2): string {
+  if (!Number.isFinite(value)) return '—';
+  const fixed = value.toFixed(maximumFractionDigits);
+  const [integer, fraction] = fixed.split('.');
+  const grouped = integer.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  const decimals = fraction?.replace(/0+$/, '');
+  return decimals ? `${grouped}.${decimals}` : grouped;
+}
 
 export function formatCost(cents: number): string {
-  return soles.format(cents / 100);
+  if (!Number.isFinite(cents)) return '—';
+  const [integer, fraction] = (Math.abs(cents) / 100).toFixed(2).split('.');
+  const grouped = integer.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  return `${cents < 0 ? '−' : ''}S/\u00a0${grouped}.${fraction}`;
 }

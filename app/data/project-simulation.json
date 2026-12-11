@@ -1,0 +1,159 @@
+{
+  "version": "SIM-01",
+  "approvedAt": "2026-12-11",
+  "approvalRecord": "SIM-AC-001",
+  "notice": "Caso académico simulado. Importes de comparación, beneficios, responsables y aprobaciones se adoptan para el ejercicio; no representan cotizaciones, mediciones ni decisiones reales de la empresa.",
+  "managementReserveShare": 30,
+  "weeklyCashCapacity": 10000,
+  "economics": {
+    "years": 3,
+    "annualDiscountRate": 0.12,
+    "annualBaseOperations": 14400,
+    "annualBaseCorrectOperations": 10080,
+    "residualValue": 0,
+    "replacementCost": 0,
+    "inflation": 0,
+    "alternatives": [
+      {
+        "id": "A1",
+        "initialCost": 10500,
+        "monthlyCost": 350,
+        "annualBenefits": 9000,
+        "annualAdditionalCorrectOperations": 1200,
+        "scores": [
+          2,
+          4,
+          2,
+          5,
+          3,
+          5
+        ],
+        "admitted": false,
+        "rationale": "Solución parcial: ordena archivos, pero no integra en tiempo real almacén y tienda; se excluye de la selección final."
+      },
+      {
+        "id": "A2",
+        "initialCost": 21800,
+        "monthlyCost": 550,
+        "annualBenefits": 18000,
+        "annualAdditionalCorrectOperations": 3600,
+        "scores": [
+          4,
+          3,
+          4,
+          2,
+          3,
+          3
+        ],
+        "admitted": true,
+        "rationale": "Cubre el alcance mediante servidor local; exige mayor inversión y soporte de infraestructura propia."
+      },
+      {
+        "id": "A3",
+        "initialCost": 17006,
+        "monthlyCost": 473,
+        "annualBenefits": 19800,
+        "annualAdditionalCorrectOperations": 3600,
+        "scores": [
+          5,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "admitted": true,
+        "rationale": "Seleccionada: integración cloud, mejor puntaje ponderado y mayor VAN entre las opciones admitidas."
+      }
+    ],
+    "benefits": [
+      {
+        "name": "Papelería y reprocesos evitados",
+        "monthly": 300,
+        "basis": "Supuesto de 200 operaciones mensuales con corrección o documentación adicional a S/ 1,50 por evento."
+      },
+      {
+        "name": "Pérdidas de inventario evitadas",
+        "monthly": 450,
+        "basis": "Supuesto de 3 incidencias mensuales de S/ 150, distintas de correcciones y ventas recuperadas."
+      },
+      {
+        "name": "Margen por ventas recuperadas",
+        "monthly": 900,
+        "basis": "Supuesto de 6 ventas adicionales al mes con S/ 150 de margen de contribución por venta; no se usa el ingreso bruto."
+      }
+    ]
+  },
+  "riskAllocations": [
+    {
+      "id": "R-01",
+      "name": "Demora o variación de entrega de equipos",
+      "phase": "1.3",
+      "share": 35,
+      "response": "Alternativa de proveedor y transporte; seguimiento a FS+5d."
+    },
+    {
+      "id": "R-02",
+      "name": "Metrado y accesorios de red adicionales",
+      "phase": "1.4",
+      "share": 30,
+      "response": "Reserva de materiales y ajuste de recorridos dentro del alcance."
+    },
+    {
+      "id": "R-03",
+      "name": "Depuración y carga inicial de datos",
+      "phase": "1.6",
+      "share": 20,
+      "response": "Limpieza y conciliación adicional del inventario previsto."
+    },
+    {
+      "id": "R-04",
+      "name": "Refuerzo de capacitación y aceptación",
+      "phase": "1.7–1.8",
+      "share": 15,
+      "response": "Sesión adicional y repetición de escenarios de aceptación."
+    }
+  ],
+  "owners": [
+    {
+      "phase": "1.1",
+      "name": "Marcelo Edmundo Bilbao Roca",
+      "role": "Project Manager y control integrado"
+    },
+    {
+      "phase": "1.2",
+      "name": "Benjamín Adriano Chipana Bandera",
+      "role": "Diseño técnico"
+    },
+    {
+      "phase": "1.3",
+      "name": "Xavier Diego Zegarra Ortega",
+      "role": "Adquisiciones"
+    },
+    {
+      "phase": "1.4",
+      "name": "Benjamín Adriano Chipana Bandera",
+      "role": "Red local y enlace"
+    },
+    {
+      "phase": "1.5",
+      "name": "Xavier Diego Zegarra Ortega",
+      "role": "Puestos operativos"
+    },
+    {
+      "phase": "1.6",
+      "name": "Alfaro Mendoza José Luis",
+      "role": "Servicios cloud y datos"
+    },
+    {
+      "phase": "1.7",
+      "name": "Xavier Diego Zegarra Ortega",
+      "role": "Capacitación"
+    },
+    {
+      "phase": "1.8",
+      "name": "Benjamín Adriano Chipana Bandera",
+      "role": "Pruebas y aceptación"
+    }
+  ]
+}

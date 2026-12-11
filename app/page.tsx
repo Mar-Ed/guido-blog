@@ -375,6 +375,11 @@ export default function Home() {
 
       {/* Main Content */}
       <main className="flex-1 min-w-0 h-full pt-16 overflow-y-auto relative p-6 md:p-10 lg:p-14">
+          <aside id="escenario-simulado" aria-label="Naturaleza académica del caso" className="mb-8 rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-slate-700">
+            <strong className="text-blue-900">Caso académico simulado · SIM-01.</strong> Presupuestos, beneficios, cronograma, roles y aprobaciones se adoptan para el ejercicio. Las proyecciones y decisiones ficticias no representan cotizaciones, mediciones ni autorizaciones reales de Inversiones Guido. Las fotografías y la entrevista se conservan como materiales de contexto.
+          </aside>
+
+
         <div className="max-w-6xl mx-auto space-y-16">
           
           {/* Hero Section */}
