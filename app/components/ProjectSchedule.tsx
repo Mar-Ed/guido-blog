@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ScheduleBaseline from "./ScheduleBaseline";
 import schedule from "../data/project-schedule.json";
 
 const actionClass = "inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-semibold text-slate-700 transition-colors hover:border-blue-300 hover:bg-blue-50 hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600";
@@ -89,6 +90,9 @@ export default function ProjectSchedule() {
       </header>
 
       <nav aria-label="Navegación del cronograma" className="flex flex-wrap gap-2">
+        <a className={actionClass} href="#linea-base-cronograma">Línea base</a>
+        <a className={actionClass} href="#calendario-proyecto">Calendario</a>
+        <a className={actionClass} href="#ruta-critica-cpm">Ruta crítica</a>
         <a className={actionClass} href="#gantt-general">General</a>
         {schedule.phases.map((phase) => (
           <a key={phase.code} className={actionClass} href={`#gantt-fase-${phase.code.replace(".", "-")}`}>
@@ -98,6 +102,8 @@ export default function ProjectSchedule() {
         ))}
       </nav>
 
+      <ScheduleBaseline />
+
       <section id="gantt-general" aria-labelledby="gantt-general-titulo" className="scroll-mt-24 space-y-4">
         <div>
           <p className="text-xs font-bold uppercase tracking-wider text-blue-700">Vista general</p>
@@ -106,7 +112,7 @@ export default function ProjectSchedule() {
         </div>
         <ScheduleFigure chart={schedule.general} />
         <p className="border-l-2 border-slate-300 pl-4 text-sm leading-relaxed text-slate-600">
-          Periodo del gráfico general: 4 de enero al 24 de marzo de 2027. Las capturas de 1.5 y 1.6 muestran noviembre y diciembre; sus fechas requieren conciliación con el cronograma general.
+          Periodo del gráfico general: 4 de enero al 24 de marzo de 2027. Las capturas históricas de 1.5 y 1.6 muestran noviembre/diciembre de 2026. El archivo actualizado ya sitúa ambas fases en 2027; la fecha de fin de 1.6 sigue pendiente de conciliación. Consulta el registro de aprobación de la línea base antes de usar esas capturas como referencia vigente.
         </p>
       </section>
 

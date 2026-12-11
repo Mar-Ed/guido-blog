@@ -4,6 +4,8 @@ import { useState } from 'react';
 import FirstInterview from './components/FirstInterview';
 import ProjectAnalysis from './components/ProjectAnalysis';
 import ProjectSchedule from './components/ProjectSchedule';
+import ProjectGovernance from './components/ProjectGovernance';
+import PerformanceControl from './components/PerformanceControl';
 import ProjectNetworkDiagrams from './components/ProjectNetworkDiagrams';
 import FieldEvidence, { FieldEvidenceIndex } from './components/FieldEvidence';
 
@@ -244,6 +246,7 @@ export default function Home() {
             </button>
             <ul id="menu-analisis" hidden={!menuOpen.analisis} className="mt-1 ml-4 space-y-1 border-l border-slate-200 px-4">
               {[
+                ['planes-gestion', 'Planes de gestión'],
                 ['arbol-problemas', 'Árbol de problemas'],
                 ['arbol-objetivos', 'Árbol de objetivos'],
                 ['alternativas-solucion', 'Alternativas de solución'],
@@ -251,6 +254,8 @@ export default function Home() {
                 ['evaluacion-alternativas', '7. Evaluación y justificación'],
                 ['analisis-economico', '7.2. Costos y beneficios'],
                 ['estimacion-costos', '7.3. Estimación de costos'],
+                ['linea-base-costos', 'Línea base de costos'],
+                ['curva-s', 'Curva S y financiamiento'],
               ].map(([id, label]) => (
                 <li key={id}>
                   <button type="button" onClick={() => scrollTo(id, 'analisis')} className="min-h-11 w-full rounded-r-md py-2 pl-4 text-left text-sm text-slate-600 transition-colors hover:bg-slate-50 hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">{label}</button>
@@ -267,8 +272,13 @@ export default function Home() {
               className={`flex min-h-12 w-full items-center gap-3 rounded-lg px-4 py-2.5 text-left text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 ${activeSection === 'cronograma' ? 'bg-blue-50 text-blue-700' : 'text-slate-700 hover:bg-slate-50'}`}
             >
               <i className="fas fa-chart-gantt w-5 text-center text-blue-700" aria-hidden="true"></i>
-              Cronograma Gantt
+              Cronograma y línea base
             </button>
+            <div className="ml-4 border-l border-slate-200 pl-4">
+              {[['ruta-critica-cpm', 'Ruta crítica · 120 actividades'], ['control-desempeno', 'Control de desempeño']].map(([id, label]) => (
+                <button key={id} type="button" onClick={() => scrollTo(id, 'cronograma')} className="min-h-11 w-full rounded-r-md py-2 pl-4 text-left text-sm text-slate-600 transition-colors hover:bg-slate-50 hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">{label}</button>
+              ))}
+            </div>
           </div>
 
           <div className="px-4 mb-2">
@@ -1115,6 +1125,10 @@ export default function Home() {
 
           <hr className="border-slate-200" />
 
+          <ProjectGovernance />
+
+          <hr className="border-slate-200" />
+
           <ProjectAnalysis />
 
           <hr className="border-slate-200" />
@@ -1124,6 +1138,10 @@ export default function Home() {
           <hr className="border-slate-200" />
 
           <ProjectNetworkDiagrams />
+
+          <hr className="border-slate-200" />
+
+          <PerformanceControl />
 
           <hr className="border-slate-200" />
 

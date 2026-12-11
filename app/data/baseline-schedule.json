@@ -1,0 +1,2161 @@
+{
+  "version": "LB-01-propuesta",
+  "start": "2027-01-04",
+  "finish": "2027-03-24",
+  "weeks": 12,
+  "workingHoursPerDay": 8,
+  "sourceUrl": "https://drive.google.com/drive/folders/1jEmmyDrWjCymvd98q0-Bu_jQ4eC5yn3S",
+  "sources": [
+    {
+      "file": "Gantt1.1y1.2.pod",
+      "sha256": "c41428935825ca08dd97ffebd40b35c85bd27dc8d56832abad3abadb71c64975"
+    },
+    {
+      "file": "GAntt_Fase_1.3y_1.4.tmp",
+      "sha256": "cd27506c497e79c8f1f6347d06f55ae93884856f74d93ac1461552c5ed4b2946"
+    },
+    {
+      "file": "Gantt1.5y1.6.pod",
+      "sha256": "0ab211813806719011f0115810672180f15dbcda4c0cbb774e55b3543aa7bea6"
+    },
+    {
+      "file": "Gantt_Fases_1.7_y_1.8.pod",
+      "sha256": "ebafce66b35b5dbce7cd0859d13ec51add198893629054a9d229684553eaed3d"
+    },
+    {
+      "file": "diagrama_general.pod",
+      "sha256": "061a8f3d0ee317e47102f54274c6e6786030ef0214bf81b15f8b7f6747bc7900"
+    }
+  ],
+  "phaseWindows": [
+    {
+      "phase": "1.1",
+      "label": "1.1 Gestión: acta y planes",
+      "start": "2027-01-04",
+      "finish": "2027-01-13",
+      "duration": 8.0
+    },
+    {
+      "phase": "1.2",
+      "label": "1.2 Diseño técnico aprobado",
+      "start": "2027-01-07",
+      "finish": "2027-01-21",
+      "duration": 11.0
+    },
+    {
+      "phase": "1.3",
+      "label": "1.3 Servicios y equipos adquiridos",
+      "start": "2027-01-22",
+      "finish": "2027-02-11",
+      "duration": 15.0
+    },
+    {
+      "phase": "1.4",
+      "label": "1.4 Red local y enlace operativos",
+      "start": "2027-02-11",
+      "finish": "2027-02-26",
+      "duration": 12.0
+    },
+    {
+      "phase": "1.5",
+      "label": "1.5 Puestos operativos equipados",
+      "start": "2027-02-19",
+      "finish": "2027-03-04",
+      "duration": 10.0
+    },
+    {
+      "phase": "1.6",
+      "label": "1.6 Servicios cloud configurados",
+      "start": "2027-02-02",
+      "finish": "2027-03-08",
+      "duration": 25.0
+    },
+    {
+      "phase": "1.7",
+      "label": "1.7 Procedimientos y personal capacitado",
+      "start": "2027-02-24",
+      "finish": "2027-03-10",
+      "duration": 11.0
+    },
+    {
+      "phase": "1.8",
+      "label": "1.8 Solución probada y aceptada",
+      "start": "2027-03-04",
+      "finish": "2027-03-23",
+      "duration": 14.0
+    },
+    {
+      "phase": "1.1",
+      "label": "1.1 Gestión: seguimiento y cierre",
+      "start": "2027-01-14",
+      "finish": "2027-03-24",
+      "duration": 50.0
+    }
+  ],
+  "activities": [
+    {
+      "code": "A1.1.1.1",
+      "label": "Reunir con gerencia: objetivo y alcance",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-04",
+      "sourceFinish": "2027-01-04",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": []
+    },
+    {
+      "code": "A1.1.1.2",
+      "label": "Identificar interesados y roles",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-05",
+      "sourceFinish": "2027-01-05",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.1.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.1.3",
+      "label": "Redactar el acta de constitución",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-06",
+      "sourceFinish": "2027-01-06",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.1.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.1.4",
+      "label": "Obtener la firma de gerencia",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-07",
+      "sourceFinish": "2027-01-07",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.1.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.2.1.1",
+      "label": "Listar actividades de los paquetes",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-08",
+      "sourceFinish": "2027-01-08",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.1.4",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.2.1.2",
+      "label": "Estimar duraciones y dependencias",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-11",
+      "sourceFinish": "2027-01-11",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.2.1.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.2.1.3",
+      "label": "Fijar hitos y ruta crítica",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-12",
+      "sourceFinish": "2027-01-12",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.2.1.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.2.1.4",
+      "label": "Presentar y aprobar cronograma",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-13",
+      "sourceFinish": "2027-01-13",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.2.1.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.2.2.1",
+      "label": "Estimar costos por paquete",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-11",
+      "sourceFinish": "2027-01-11",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.1.4",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.2.2.2",
+      "label": "Incluir reserva para imprevistos",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-12",
+      "sourceFinish": "2027-01-12",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.2.2.1",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.1.2.3.3",
+          "type": "SS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.2.2.3",
+      "label": "Consolidar y aprobar presupuesto",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-13",
+      "sourceFinish": "2027-01-13",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.2.2.2",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.1.2.1.4",
+          "type": "SS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.2.3.1",
+      "label": "Identificar riesgos",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-08",
+      "sourceFinish": "2027-01-08",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.1.4",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.2.3.2",
+      "label": "Evaluar probabilidad e impacto",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-11",
+      "sourceFinish": "2027-01-11",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.2.3.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.2.3.3",
+      "label": "Definir respuestas y responsables",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-12",
+      "sourceFinish": "2027-01-12",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.2.3.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.2.4.1",
+      "label": "Elaborar matriz de interesados",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-08",
+      "sourceFinish": "2027-01-08",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.1.4",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.2.4.2",
+      "label": "Definir frecuencia y medios",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-11",
+      "sourceFinish": "2027-01-11",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.2.4.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.2.4.3",
+      "label": "Validar plan de comunicaciones",
+      "phase": "1.1",
+      "duration": 1.0,
+      "sourceStart": "2027-01-12",
+      "sourceFinish": "2027-01-12",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.2.4.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.3.1",
+      "label": "Medir el avance semanal",
+      "phase": "1.1",
+      "duration": 49.0,
+      "sourceStart": "2027-01-14",
+      "sourceFinish": "2027-03-23",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.2.2.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.3.2",
+      "label": "Elaborar y enviar informe de avance",
+      "phase": "1.1",
+      "duration": 48.0,
+      "sourceStart": "2027-01-15",
+      "sourceFinish": "2027-03-23",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.3.1",
+          "type": "SS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.3.3",
+      "label": "Registrar y aprobar cambios",
+      "phase": "1.1",
+      "duration": 43.0,
+      "sourceStart": "2027-01-22",
+      "sourceFinish": "2027-03-23",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.3.2",
+          "type": "SS",
+          "lag": 5.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.4.1",
+      "label": "Comparar resultados con objetivo SMART",
+      "phase": "1.1",
+      "duration": 0.25,
+      "sourceStart": "2027-03-24",
+      "sourceFinish": "2027-03-24",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.8.4.3",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.1.3.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.4.2",
+      "label": "Recoger lecciones aprendidas",
+      "phase": "1.1",
+      "duration": 0.25,
+      "sourceStart": "2027-03-24",
+      "sourceFinish": "2027-03-24",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.4.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.1.4.3",
+      "label": "Elaborar y entregar informe final",
+      "phase": "1.1",
+      "duration": 0.5,
+      "sourceStart": "2027-03-24",
+      "sourceFinish": "2027-03-24",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.4.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.1.1",
+      "label": "Recorrer almacén, taller y tienda",
+      "phase": "1.2",
+      "duration": 1.0,
+      "sourceStart": "2027-01-07",
+      "sourceFinish": "2027-01-07",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.1.4",
+          "type": "SS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.1.2",
+      "label": "Registrar equipos y puntos de conexión",
+      "phase": "1.2",
+      "duration": 2.0,
+      "sourceStart": "2027-01-07",
+      "sourceFinish": "2027-01-08",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.2.1.1",
+          "type": "SS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.1.3",
+      "label": "Evaluar cobertura y tomar fotos",
+      "phase": "1.2",
+      "duration": 1.0,
+      "sourceStart": "2027-01-11",
+      "sourceFinish": "2027-01-11",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.2.1.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.1.4",
+      "label": "Elaborar plano e informe y aprobar",
+      "phase": "1.2",
+      "duration": 1.0,
+      "sourceStart": "2027-01-12",
+      "sourceFinish": "2027-01-12",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.2.1.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.2.1",
+      "label": "Medir velocidad y estabilidad de Internet",
+      "phase": "1.2",
+      "duration": 1.0,
+      "sourceStart": "2027-01-07",
+      "sourceFinish": "2027-01-07",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.1.4",
+          "type": "SS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.2.2",
+      "label": "Probar calidad del enlace",
+      "phase": "1.2",
+      "duration": 1.0,
+      "sourceStart": "2027-01-08",
+      "sourceFinish": "2027-01-08",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.2.2.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.2.3",
+      "label": "Documentar resultados y capacidad",
+      "phase": "1.2",
+      "duration": 1.0,
+      "sourceStart": "2027-01-11",
+      "sourceFinish": "2027-01-11",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.2.2.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.3.1",
+      "label": "Entrevistar a almacén y ventas",
+      "phase": "1.2",
+      "duration": 1.0,
+      "sourceStart": "2027-01-07",
+      "sourceFinish": "2027-01-07",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.1.4",
+          "type": "SS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.3.2",
+      "label": "Listar los puestos operativos",
+      "phase": "1.2",
+      "duration": 1.0,
+      "sourceStart": "2027-01-08",
+      "sourceFinish": "2027-01-08",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.2.3.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.3.3",
+      "label": "Validar la lista con gerencia",
+      "phase": "1.2",
+      "duration": 1.0,
+      "sourceStart": "2027-01-11",
+      "sourceFinish": "2027-01-11",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.2.3.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.4.1",
+      "label": "Dimensionar puntos cableados y Wi-Fi",
+      "phase": "1.2",
+      "duration": 2.0,
+      "sourceStart": "2027-01-13",
+      "sourceFinish": "2027-01-14",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.2.1.4",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.2.2.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.4.2",
+      "label": "Definir equipos de red y UPS",
+      "phase": "1.2",
+      "duration": 2.0,
+      "sourceStart": "2027-01-15",
+      "sourceFinish": "2027-01-18",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.2.4.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.4.3",
+      "label": "Dibujar plano y listar materiales",
+      "phase": "1.2",
+      "duration": 2.0,
+      "sourceStart": "2027-01-19",
+      "sourceFinish": "2027-01-20",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.2.4.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.4.4",
+      "label": "Aprobar el diseño",
+      "phase": "1.2",
+      "duration": 1.0,
+      "sourceStart": "2027-01-21",
+      "sourceFinish": "2027-01-21",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.2.4.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.5.1",
+      "label": "Definir criterios de comparación cloud",
+      "phase": "1.2",
+      "duration": 1.0,
+      "sourceStart": "2027-01-07",
+      "sourceFinish": "2027-01-07",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.1.1.4",
+          "type": "SS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.5.2",
+      "label": "Evaluar servicios candidatos",
+      "phase": "1.2",
+      "duration": 2.0,
+      "sourceStart": "2027-01-08",
+      "sourceFinish": "2027-01-11",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.2.5.1",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.2.3.3",
+          "type": "FF",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.5.3",
+      "label": "Verificar mecanismo SUNAT",
+      "phase": "1.2",
+      "duration": 2.0,
+      "sourceStart": "2027-01-12",
+      "sourceFinish": "2027-01-13",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.2.5.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.2.5.4",
+      "label": "Elegir el servicio y aprobar",
+      "phase": "1.2",
+      "duration": 1.0,
+      "sourceStart": "2027-01-14",
+      "sourceFinish": "2027-01-14",
+      "source": "Gantt1.1y1.2.pod",
+      "predecessors": [
+        {
+          "code": "A1.2.5.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.3.1.1.1",
+      "label": "Solicitar propuestas de Internet y enlace",
+      "phase": "1.3",
+      "duration": 3.0,
+      "sourceStart": "2027-01-22",
+      "sourceFinish": "2027-01-26",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": []
+    },
+    {
+      "code": "A1.3.1.1.2",
+      "label": "Negociar capacidad y condiciones",
+      "phase": "1.3",
+      "duration": 4.0,
+      "sourceStart": "2027-01-27",
+      "sourceFinish": "2027-02-01",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.3.1.1.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.3.1.1.3",
+      "label": "Firmar el contrato",
+      "phase": "1.3",
+      "duration": 2.0,
+      "sourceStart": "2027-02-02",
+      "sourceFinish": "2027-02-03",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.3.1.1.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.3.1.2.1",
+      "label": "Seleccionar el plan cloud",
+      "phase": "1.3",
+      "duration": 1.0,
+      "sourceStart": "2027-01-22",
+      "sourceFinish": "2027-01-22",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": []
+    },
+    {
+      "code": "A1.3.1.2.2",
+      "label": "Negociar soporte y condiciones",
+      "phase": "1.3",
+      "duration": 1.0,
+      "sourceStart": "2027-01-25",
+      "sourceFinish": "2027-01-25",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.3.1.2.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.3.1.2.3",
+      "label": "Contratar y activar suscripción",
+      "phase": "1.3",
+      "duration": 1.0,
+      "sourceStart": "2027-01-26",
+      "sourceFinish": "2027-01-26",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.3.1.2.2",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.3.2.1.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.3.2.1.1",
+      "label": "Pedir cotizaciones desglosadas",
+      "phase": "1.3",
+      "duration": 1.0,
+      "sourceStart": "2027-01-22",
+      "sourceFinish": "2027-01-22",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": []
+    },
+    {
+      "code": "A1.3.2.1.2",
+      "label": "Comparar precios, plazos y garantías",
+      "phase": "1.3",
+      "duration": 1.0,
+      "sourceStart": "2027-01-25",
+      "sourceFinish": "2027-01-25",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.3.2.1.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.3.2.1.3",
+      "label": "Elegir proveedor con gerencia",
+      "phase": "1.3",
+      "duration": 1.0,
+      "sourceStart": "2027-01-26",
+      "sourceFinish": "2027-01-26",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.3.2.1.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.3.2.2.1",
+      "label": "Elaborar órdenes de compra",
+      "phase": "1.3",
+      "duration": 1.0,
+      "sourceStart": "2027-01-27",
+      "sourceFinish": "2027-01-27",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.3.2.1.3",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.3.1.2.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.3.2.2.2",
+      "label": "Obtener autorización de gerencia",
+      "phase": "1.3",
+      "duration": 1.0,
+      "sourceStart": "2027-01-28",
+      "sourceFinish": "2027-01-28",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.3.2.2.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.3.2.2.3",
+      "label": "Enviar al proveedor y confirmar entrega",
+      "phase": "1.3",
+      "duration": 1.0,
+      "sourceStart": "2027-01-29",
+      "sourceFinish": "2027-01-29",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.3.2.2.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.3.2.3.1",
+      "label": "Recibir los equipos",
+      "phase": "1.3",
+      "duration": 1.0,
+      "sourceStart": "2027-02-06",
+      "sourceFinish": "2027-02-08",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.3.2.2.3",
+          "type": "FS",
+          "lag": 5.0
+        }
+      ]
+    },
+    {
+      "code": "A1.3.2.3.2",
+      "label": "Verificar cantidad y estado",
+      "phase": "1.3",
+      "duration": 1.0,
+      "sourceStart": "2027-02-09",
+      "sourceFinish": "2027-02-09",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.3.2.3.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.3.2.3.3",
+      "label": "Registrar, rotular y firmar acta",
+      "phase": "1.3",
+      "duration": 1.0,
+      "sourceStart": "2027-02-10",
+      "sourceFinish": "2027-02-10",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.3.2.3.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.4.1.1",
+      "label": "Instalar canalización y cableado",
+      "phase": "1.4",
+      "duration": 2.0,
+      "sourceStart": "2027-02-11",
+      "sourceFinish": "2027-02-12",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.3.2.3.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.4.1.2",
+      "label": "Instalar y rotular puntos de red",
+      "phase": "1.4",
+      "duration": 2.0,
+      "sourceStart": "2027-02-15",
+      "sourceFinish": "2027-02-16",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.4.1.1",
+          "type": "SS",
+          "lag": 2.0
+        }
+      ]
+    },
+    {
+      "code": "A1.4.1.3",
+      "label": "Probar cada punto",
+      "phase": "1.4",
+      "duration": 1.0,
+      "sourceStart": "2027-02-17",
+      "sourceFinish": "2027-02-17",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.4.1.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.4.2.1",
+      "label": "Instalar switches, router y puntos de acceso",
+      "phase": "1.4",
+      "duration": 1.0,
+      "sourceStart": "2027-02-18",
+      "sourceFinish": "2027-02-18",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.4.1.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.4.2.2",
+      "label": "Configurar direcciones, redes y seguridad",
+      "phase": "1.4",
+      "duration": 1.0,
+      "sourceStart": "2027-02-19",
+      "sourceFinish": "2027-02-19",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.4.2.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.4.2.3",
+      "label": "Verificar cobertura",
+      "phase": "1.4",
+      "duration": 1.0,
+      "sourceStart": "2027-02-22",
+      "sourceFinish": "2027-02-22",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.4.2.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.4.3.1",
+      "label": "Instalar el enlace entre áreas",
+      "phase": "1.4",
+      "duration": 1.0,
+      "sourceStart": "2027-02-19",
+      "sourceFinish": "2027-02-19",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.4.2.1",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.4.4.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.4.3.2",
+      "label": "Configurar comunicación segura",
+      "phase": "1.4",
+      "duration": 1.0,
+      "sourceStart": "2027-02-22",
+      "sourceFinish": "2027-02-22",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.4.3.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.4.3.3",
+      "label": "Probar estabilidad y velocidad",
+      "phase": "1.4",
+      "duration": 1.0,
+      "sourceStart": "2027-02-23",
+      "sourceFinish": "2027-02-23",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.4.3.2",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.4.4.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.4.4.1",
+      "label": "Instalar UPS en equipos de red y puestos críticos",
+      "phase": "1.4",
+      "duration": 2.0,
+      "sourceStart": "2027-02-11",
+      "sourceFinish": "2027-02-12",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.3.2.3.3",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.3.1.1.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.4.4.2",
+      "label": "Simular corte de energía",
+      "phase": "1.4",
+      "duration": 1.0,
+      "sourceStart": "2027-02-15",
+      "sourceFinish": "2027-02-15",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.4.4.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.4.5.1",
+      "label": "Probar conectividad, velocidad y cobertura por puesto",
+      "phase": "1.4",
+      "duration": 1.0,
+      "sourceStart": "2027-02-24",
+      "sourceFinish": "2027-02-24",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.4.3.3",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.4.2.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.4.5.2",
+      "label": "Corregir fallas encontradas",
+      "phase": "1.4",
+      "duration": 1.0,
+      "sourceStart": "2027-02-25",
+      "sourceFinish": "2027-02-25",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.4.5.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.4.5.3",
+      "label": "Elaborar el informe de pruebas",
+      "phase": "1.4",
+      "duration": 1.0,
+      "sourceStart": "2027-02-26",
+      "sourceFinish": "2027-02-26",
+      "source": "GAntt_Fase_1.3y_1.4.tmp",
+      "predecessors": [
+        {
+          "code": "A1.4.5.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.5.1.1",
+      "label": "Instalar equipos en los puestos",
+      "phase": "1.5",
+      "duration": 3.0,
+      "sourceStart": "2027-02-19",
+      "sourceFinish": "2027-02-23",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.4.2.3",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.4.4.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.5.1.2",
+      "label": "Conectarlos a la red",
+      "phase": "1.5",
+      "duration": 1.0,
+      "sourceStart": "2027-02-24",
+      "sourceFinish": "2027-02-24",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.5.1.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.5.1.3",
+      "label": "Configurar acceso al cloud",
+      "phase": "1.5",
+      "duration": 2.0,
+      "sourceStart": "2027-02-25",
+      "sourceFinish": "2027-02-26",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.5.1.2",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.3.1.2.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.5.2.1",
+      "label": "Instalar las lectoras",
+      "phase": "1.5",
+      "duration": 2.0,
+      "sourceStart": "2027-02-24",
+      "sourceFinish": "2027-02-25",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.5.1.1",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.5.4.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.5.2.2",
+      "label": "Configurar y probar lectura",
+      "phase": "1.5",
+      "duration": 2.0,
+      "sourceStart": "2027-03-01",
+      "sourceFinish": "2027-03-02",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.5.1.3",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.5.2.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.5.3.1",
+      "label": "Instalar y configurar impresoras",
+      "phase": "1.5",
+      "duration": 2.0,
+      "sourceStart": "2027-02-24",
+      "sourceFinish": "2027-02-25",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.5.2.1",
+          "type": "SS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.5.3.2",
+      "label": "Imprimir ticket de prueba",
+      "phase": "1.5",
+      "duration": 1.0,
+      "sourceStart": "2027-02-26",
+      "sourceFinish": "2027-02-26",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.5.3.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.5.4.1",
+      "label": "Definir codificación de productos",
+      "phase": "1.5",
+      "duration": 2.0,
+      "sourceStart": "2027-02-19",
+      "sourceFinish": "2027-02-22",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.3.1.2.3",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.2.5.4",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.5.4.2",
+      "label": "Generar e imprimir etiquetas",
+      "phase": "1.5",
+      "duration": 2.0,
+      "sourceStart": "2027-03-01",
+      "sourceFinish": "2027-03-02",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.5.4.1",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.5.3.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.5.4.3",
+      "label": "Etiquetar productos y tableros",
+      "phase": "1.5",
+      "duration": 2.0,
+      "sourceStart": "2027-03-03",
+      "sourceFinish": "2027-03-04",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.5.4.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.6.1.1",
+      "label": "Definir roles",
+      "phase": "1.6",
+      "duration": 1.0,
+      "sourceStart": "2027-02-23",
+      "sourceFinish": "2027-02-23",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.3.1.2.3",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.5.4.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.6.1.2",
+      "label": "Crear usuarios y permisos",
+      "phase": "1.6",
+      "duration": 2.0,
+      "sourceStart": "2027-02-24",
+      "sourceFinish": "2027-02-25",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.6.1.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.6.1.3",
+      "label": "Verificar control de accesos",
+      "phase": "1.6",
+      "duration": 1.0,
+      "sourceStart": "2027-03-10",
+      "sourceFinish": "2027-03-10",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.6.1.2",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.6.2.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.6.2.1",
+      "label": "Recopilar registros en papel y Excel",
+      "phase": "1.6",
+      "duration": 3.0,
+      "sourceStart": "2027-03-05",
+      "sourceFinish": "2027-03-09",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.2.1.4",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.5.4.3",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.3.1.2.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.6.2.2",
+      "label": "Depurar y cargar productos y stock",
+      "phase": "1.6",
+      "duration": 3.0,
+      "sourceStart": "2027-03-10",
+      "sourceFinish": "2027-03-12",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.6.2.1",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.6.1.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.6.2.3",
+      "label": "Conteo físico y conciliación",
+      "phase": "1.6",
+      "duration": 2.0,
+      "sourceStart": "2027-03-15",
+      "sourceFinish": "2027-03-16",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.6.2.2",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.6.1.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.6.3.1",
+      "label": "Configurar entradas, salidas y ventas",
+      "phase": "1.6",
+      "duration": 2.0,
+      "sourceStart": "2027-03-15",
+      "sourceFinish": "2027-03-16",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.6.2.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.6.3.2",
+      "label": "Habilitar consulta de stock",
+      "phase": "1.6",
+      "duration": 1.0,
+      "sourceStart": "2027-03-17",
+      "sourceFinish": "2027-03-17",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.6.3.1",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.6.4.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.6.3.3",
+      "label": "Probar registro desde ambas áreas",
+      "phase": "1.6",
+      "duration": 2.0,
+      "sourceStart": "2027-03-18",
+      "sourceFinish": "2027-03-19",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.6.3.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.6.4.1",
+      "label": "Gestionar autorizaciones SUNAT",
+      "phase": "1.6",
+      "duration": 5.0,
+      "sourceStart": "2027-02-02",
+      "sourceFinish": "2027-02-08",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.3.1.2.3",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.4.3.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.6.4.2",
+      "label": "Configurar series y datos",
+      "phase": "1.6",
+      "duration": 1.0,
+      "sourceStart": "2027-02-26",
+      "sourceFinish": "2027-02-26",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.6.4.1",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.6.1.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.6.4.3",
+      "label": "Emitir comprobante de prueba",
+      "phase": "1.6",
+      "duration": 1.0,
+      "sourceStart": "2027-03-01",
+      "sourceFinish": "2027-03-01",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.6.4.2",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.5.1.3",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.5.3.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.6.5.1",
+      "label": "Programar copias de seguridad",
+      "phase": "1.6",
+      "duration": 1.0,
+      "sourceStart": "2027-03-17",
+      "sourceFinish": "2027-03-17",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.6.2.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.6.5.2",
+      "label": "Definir procedimiento de recuperación",
+      "phase": "1.6",
+      "duration": 1.0,
+      "sourceStart": "2027-03-18",
+      "sourceFinish": "2027-03-18",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.6.5.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.6.5.3",
+      "label": "Restaurar una copia de prueba",
+      "phase": "1.6",
+      "duration": 1.0,
+      "sourceStart": "2027-03-19",
+      "sourceFinish": "2027-03-19",
+      "source": "Gantt1.5y1.6.pod",
+      "predecessors": [
+        {
+          "code": "A1.6.5.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.7.1.1",
+      "label": "Revisar formatos actuales",
+      "phase": "1.7",
+      "duration": 2.0,
+      "sourceStart": "2027-02-24",
+      "sourceFinish": "2027-02-25",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": []
+    },
+    {
+      "code": "A1.7.1.2",
+      "label": "Diseñar el formato único",
+      "phase": "1.7",
+      "duration": 2.0,
+      "sourceStart": "2027-02-26",
+      "sourceFinish": "2027-03-01",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.7.1.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.7.1.3",
+      "label": "Validar y aprobar el formato",
+      "phase": "1.7",
+      "duration": 1.0,
+      "sourceStart": "2027-03-02",
+      "sourceFinish": "2027-03-02",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.7.1.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.7.2.1",
+      "label": "Definir responsables y pasos",
+      "phase": "1.7",
+      "duration": 2.0,
+      "sourceStart": "2027-02-26",
+      "sourceFinish": "2027-03-01",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.7.1.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.7.2.2",
+      "label": "Definir la conciliación",
+      "phase": "1.7",
+      "duration": 2.0,
+      "sourceStart": "2027-03-02",
+      "sourceFinish": "2027-03-03",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.7.2.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.7.2.3",
+      "label": "Redactar y aprobar procedimientos",
+      "phase": "1.7",
+      "duration": 2.0,
+      "sourceStart": "2027-03-04",
+      "sourceFinish": "2027-03-05",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.7.2.2",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.7.1.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.7.3.1",
+      "label": "Preparar materiales y sesiones",
+      "phase": "1.7",
+      "duration": 2.0,
+      "sourceStart": "2027-03-02",
+      "sourceFinish": "2027-03-03",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.7.1.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.7.3.2",
+      "label": "Capacitar en POS, lectoras y cloud",
+      "phase": "1.7",
+      "duration": 2.0,
+      "sourceStart": "2027-03-04",
+      "sourceFinish": "2027-03-05",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.7.3.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.7.3.3",
+      "label": "Práctica guiada y asistencia",
+      "phase": "1.7",
+      "duration": 3.0,
+      "sourceStart": "2027-03-08",
+      "sourceFinish": "2027-03-10",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.7.3.2",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.7.4.3",
+          "type": "FF",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.7.4.1",
+      "label": "Redactar guías rápidas",
+      "phase": "1.7",
+      "duration": 2.0,
+      "sourceStart": "2027-03-04",
+      "sourceFinish": "2027-03-05",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.7.2.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.7.4.2",
+      "label": "Incluir qué hacer ante fallos",
+      "phase": "1.7",
+      "duration": 1.0,
+      "sourceStart": "2027-03-08",
+      "sourceFinish": "2027-03-08",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.7.4.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.7.4.3",
+      "label": "Imprimir y entregar guías",
+      "phase": "1.7",
+      "duration": 2.0,
+      "sourceStart": "2027-03-09",
+      "sourceFinish": "2027-03-10",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.7.4.2",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.7.2.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.8.1.1",
+      "label": "Diseñar protocolo de pruebas",
+      "phase": "1.8",
+      "duration": 2.0,
+      "sourceStart": "2027-03-04",
+      "sourceFinish": "2027-03-05",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": []
+    },
+    {
+      "code": "A1.8.1.2",
+      "label": "Probar inventario, ventas y comprobantes",
+      "phase": "1.8",
+      "duration": 3.0,
+      "sourceStart": "2027-03-08",
+      "sourceFinish": "2027-03-10",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.8.1.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.8.1.3",
+      "label": "Registrar y corregir incidencias",
+      "phase": "1.8",
+      "duration": 2.0,
+      "sourceStart": "2027-03-09",
+      "sourceFinish": "2027-03-10",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.8.1.2",
+          "type": "SS",
+          "lag": 1.0
+        }
+      ]
+    },
+    {
+      "code": "A1.8.1.4",
+      "label": "Aprobar el informe",
+      "phase": "1.8",
+      "duration": 1.0,
+      "sourceStart": "2027-03-11",
+      "sourceFinish": "2027-03-11",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.8.1.3",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.8.1.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.8.2.1",
+      "label": "Simular corte de Internet",
+      "phase": "1.8",
+      "duration": 1.0,
+      "sourceStart": "2027-03-12",
+      "sourceFinish": "2027-03-12",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.8.1.4",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.8.2.2",
+      "label": "Simular corte de energía",
+      "phase": "1.8",
+      "duration": 1.0,
+      "sourceStart": "2027-03-15",
+      "sourceFinish": "2027-03-15",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.8.2.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.8.2.3",
+      "label": "Restaurar copia y documentar",
+      "phase": "1.8",
+      "duration": 1.0,
+      "sourceStart": "2027-03-16",
+      "sourceFinish": "2027-03-16",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.8.2.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.8.3.1",
+      "label": "Operar en condiciones reales",
+      "phase": "1.8",
+      "duration": 4.0,
+      "sourceStart": "2027-03-12",
+      "sourceFinish": "2027-03-17",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.8.1.4",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.7.3.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.8.3.2",
+      "label": "Atender y registrar incidencias",
+      "phase": "1.8",
+      "duration": 3.0,
+      "sourceStart": "2027-03-15",
+      "sourceFinish": "2027-03-17",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.8.3.1",
+          "type": "SS",
+          "lag": 1.0
+        }
+      ]
+    },
+    {
+      "code": "A1.8.3.3",
+      "label": "Elaborar informe de operación asistida",
+      "phase": "1.8",
+      "duration": 1.0,
+      "sourceStart": "2027-03-18",
+      "sourceFinish": "2027-03-18",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.8.3.2",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.8.3.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.8.4.1",
+      "label": "Entregar documentación y accesos",
+      "phase": "1.8",
+      "duration": 1.0,
+      "sourceStart": "2027-03-19",
+      "sourceFinish": "2027-03-19",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.8.3.3",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.8.2.3",
+          "type": "FS",
+          "lag": 0.0
+        },
+        {
+          "code": "A1.7.4.3",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.8.4.2",
+      "label": "Presentar resultados a gerencia",
+      "phase": "1.8",
+      "duration": 1.0,
+      "sourceStart": "2027-03-22",
+      "sourceFinish": "2027-03-22",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.8.4.1",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    },
+    {
+      "code": "A1.8.4.3",
+      "label": "Firmar el acta de aceptación",
+      "phase": "1.8",
+      "duration": 1.0,
+      "sourceStart": "2027-03-23",
+      "sourceFinish": "2027-03-23",
+      "source": "Gantt_Fases_1.7_y_1.8.pod",
+      "predecessors": [
+        {
+          "code": "A1.8.4.2",
+          "type": "FS",
+          "lag": 0.0
+        }
+      ]
+    }
+  ]
+}

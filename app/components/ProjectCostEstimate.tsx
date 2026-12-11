@@ -1,21 +1,11 @@
 "use client";
 
-import { useState, type ReactNode } from "react";
+import { useState } from "react";
+import BudgetDetails from "./ProjectDetails";
+import CostBaseline from "./CostBaseline";
 import budget from "../data/project-costs.json";
 import schedule from "../data/project-schedule.json";
 import { estimateProjectCosts, formatCost, toCents } from "../lib/project-costs";
-
-function BudgetDetails({ title, children }: { title: string; children: ReactNode }) {
-  return (
-    <details className="group overflow-hidden rounded-xl border border-slate-200 bg-white">
-      <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 text-sm font-semibold text-slate-800 hover:bg-slate-50 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-blue-600 [&::-webkit-details-marker]:hidden">
-        <span>{title}</span>
-        <i className="fas fa-chevron-down shrink-0 text-xs text-blue-700 group-open:rotate-180" aria-hidden="true"></i>
-      </summary>
-      <div className="space-y-4 border-t border-slate-200 p-4 sm:p-5">{children}</div>
-    </details>
-  );
-}
 
 function SourceLink({ source }: { source: string }) {
   const reference = budget.sources.find((item) => item.id === source);
@@ -131,6 +121,8 @@ export default function ProjectCostEstimate() {
         </div>
         <p className="text-sm leading-relaxed text-slate-600">Se reservan doce mensualidades completas, incluyendo las que puedan consumirse durante las pruebas. No se presuponen descuentos anuales ni meses gratis. Para comparar alternativas en 7.2 habrá que descontar también los costos actuales que se sustituyan.</p>
       </BudgetDetails>
+
+      <CostBaseline estimate={estimate} />
 
       <BudgetDetails title="Ver fuentes, supuestos y costos pendientes de validar">
         <p className="text-sm leading-relaxed text-slate-600">Consulta de referencias: {budget.reviewedAt}. Son precios publicados en las páginas consultadas, sujetos a cambios, stock y condiciones; no constituyen cotizaciones vigentes ni una selección de proveedor. Los demás importes son asignaciones de planificación.</p>
