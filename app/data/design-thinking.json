@@ -1,0 +1,54 @@
+{
+  "title": "Design Thinking para la operación de Guido",
+  "subtitle": "Optimización operativa mediante infraestructura TI, redes y servicios cloud",
+  "source": { "file": "Design_Thinking_Inversiones_Guido.pptx", "slides": 7, "scenario": "SIM-01", "type": "Caso académico simulado" },
+  "persona": {
+    "name": "Luis Ramírez", "initials": "LR", "role": "Asesor de ventas · Showroom VES", "age": 32, "experienceYears": 6,
+    "image": "/design-thinking/persona-luis-ramirez.png",
+    "profile": ["Habilidades digitales básicas: WhatsApp y Excel", "Atiende familias, oficinas y carpinteros", "Trabaja de pie, entre showroom y mostrador"],
+    "quote": "Si tuviera el stock en pantalla, cerraría la venta en un minuto.",
+    "goals": ["Confirmar stock real en segundos", "Dar precios exactos, sin errores de cálculo", "Emitir el comprobante SUNAT en menos de 1 minuto", "Despachar el mueble correcto"],
+    "frustrations": ["Llamadas y caminatas al almacén por cada consulta", "Cálculos a mano con riesgo de error", "Digitación repetida en Excel", "Papeles que se pierden; el stock no se descuenta"],
+    "needs": ["Estación POS fija conectada a red LAN", "Red Cat6 y Wi-Fi hasta el almacén", "Lectora de códigos e impresora térmica de 80 mm", "Plataforma cloud con facturación SUNAT"],
+    "tools": ["Celular y llamadas al almacén", "Cuaderno, calculadora y boletas en papel", "PC con Excel local", "Nota física al jefe de almacén"]
+  },
+  "empathy": [
+    { "title": "Ve", "icon": "fa-eye", "items": ["Cuadernos, hojas sueltas y boletas llenadas a mano", "Clientes esperando mientras se verifica el stock", "Tableros y piezas apilados sin registro de ubicación", "Una PC aislada, sin conexión con el almacén"] },
+    { "title": "Oye", "icon": "fa-ear-listen", "items": ["«¿Hay stock de este mueble?» y la espera del cliente", "Llamadas del almacén confirmando existencias", "Quejas por la fila en caja", "Reclamos por precios o montos mal calculados"] },
+    { "title": "Dice y hace", "icon": "fa-comments", "items": ["Llama por celular o camina al taller a ver stock", "Calcula precios a mano y anota en cuaderno", "Digita en Excel o llena boletas en papel", "Entrega una nota física al jefe de almacén"] },
+    { "title": "Piensa y siente", "icon": "fa-brain", "items": ["Frustración: «el cliente se impacienta»", "Inseguridad al cotizar por miedo a errar el precio", "Estrés en caja por errores de RUC y montos SUNAT", "Descontrol: el papel se pierde y el stock no cuadra"] },
+    { "title": "Esfuerzos y dolores", "icon": "fa-triangle-exclamation", "items": ["Demoras de 5–8 min por cada consulta de stock", "Doble digitación: del papel a Excel", "Errores de tipeo y descuadres de stock"] },
+    { "title": "Resultados y ganancias", "icon": "fa-bullseye", "items": ["Ver el stock al instante desde el mostrador", "Emitir comprobantes SUNAT en menos de 1 minuto", "Inventario actualizado, sin papeleo"] }
+  ],
+  "observations": [
+    "Llama por celular o camina al taller a ver stock", "Estrés en caja por errores de RUC y montos SUNAT", "Sin pantalla ni terminal en tienda", "Calcula precios a mano y anota en cuaderno", "El papel se pierde y el stock no cuadra", "Frustración: el cliente se impacienta", "Emitir comprobante SUNAT en menos de 1 minuto", "Demora 5–8 min; cliente espera; sin red en almacén", "Una PC aislada, sin conexión con el almacén", "Tachones, desorden y riesgo de error en el precio", "Nota física al jefe de almacén; stock no se descuenta", "Emociones: frustración, inseguridad, estrés, descontrol", "Confirmar stock real en segundos", "Lentitud al digitar o llenar boleta en papel", "Necesita POS, red Cat6 y Wi-Fi, lectora e impresora", "Dar un precio exacto sin errores de cálculo", "Despachar el mueble correcto con inventario al día", "Espera trabajar rápido y sin errores"
+  ],
+  "clusters": [
+    { "id": 1, "title": "Stock y comunicación", "items": ["Llamadas y caminatas por stock", "Demora de 5–8 min con el cliente esperando", "Meta: stock en segundos"] },
+    { "id": 2, "title": "Cotización y precios", "items": ["Cálculo a mano en cuaderno", "Tachones y riesgo de error", "Precio exacto sin errores"] },
+    { "id": 3, "title": "Caja y comprobante SUNAT", "items": ["Estrés por errores de RUC y montos", "Lentitud con boleta en papel", "Comprobante en menos de 1 min"] },
+    { "id": 4, "title": "Inventario y despacho", "items": ["Papel perdido; stock no cuadra", "Stock no se descuenta al momento", "Despachar el mueble correcto"] },
+    { "id": 5, "title": "Infraestructura y equipos", "items": ["PC aislada, sin red al almacén", "Sin pantalla ni terminal en tienda", "POS, red Cat6, lectora e impresora"] },
+    { "id": 6, "title": "Emociones del personal", "items": ["Frustración e impaciencia", "Inseguridad, estrés y descontrol", "Trabajar rápido y sin errores"] }
+  ],
+  "journey": [
+    { "title": "Consulta de stock", "cluster": 1, "icon": "fa-boxes-stacked", "action": "Llama al almacén o camina al taller a ver el stock", "goal": "Confirmar el stock real en segundos", "expectation": "Ver el stock en pantalla desde el mostrador", "reality": "Demora de 5–8 min por consulta; el cliente se impacienta", "emotion": "Frustración", "improvement": "Wi-Fi y red Cat6 hasta el almacén: stock en segundos" },
+    { "title": "Cotización", "cluster": 2, "icon": "fa-calculator", "action": "Calcula el precio a mano y lo anota en el cuaderno", "goal": "Dar un precio exacto, sin errores de cálculo", "expectation": "Cotizar con precios del sistema, sin cuaderno", "reality": "Tachones y riesgo de error en el precio; inseguridad al cotizar", "emotion": "Inseguridad", "improvement": "POS en la nube con lista de precios única" },
+    { "title": "Decisión del cliente", "cluster": 6, "icon": "fa-user-check", "action": "Atiende al cliente que compara opciones en el showroom", "goal": "Cerrar la venta mientras el cliente decide", "expectation": "Que el cliente decida sin esperar confirmaciones", "reality": "El cliente espera mientras se verifica el stock; quejas por la fila", "emotion": "Presión", "improvement": "Estación POS fija en el mostrador, conectada por LAN" },
+    { "title": "Cobro y comprobante", "cluster": 3, "icon": "fa-receipt", "action": "Digita en Excel o llena la boleta en papel", "goal": "Emitir el comprobante SUNAT en menos de 1 minuto", "expectation": "Cobrar y emitir el comprobante en un solo paso", "reality": "Estrés por errores de RUC y montos SUNAT; el 43,6 % notó errores en la encuesta simulada", "emotion": "Estrés", "improvement": "Lectora USB e impresora térmica: comprobante en menos de 1 min" },
+    { "title": "Despacho", "cluster": 4, "icon": "fa-truck-fast", "action": "Entrega una nota física al jefe de almacén", "goal": "Despachar el mueble correcto", "expectation": "Que el almacén reciba el pedido al instante", "reality": "La nota física se pierde; no hay registro de ubicación", "emotion": "Incertidumbre", "improvement": "Pedido digital al almacén por la red, sin papel" },
+    { "title": "Cierre de inventario", "cluster": 4, "icon": "fa-clipboard-check", "action": "Pasa los datos del papel a Excel", "goal": "Dejar el inventario al día", "expectation": "Que el stock se descuente solo", "reality": "Doble digitación y descuadres; el stock no se descuenta", "emotion": "Descontrol", "improvement": "Inventario en la nube actualizado en cada venta; UPS para continuidad de los equipos locales" },
+    { "title": "Siguiente venta", "cluster": 5, "icon": "fa-people-arrows", "action": "Atiende al siguiente cliente de la fila", "goal": "Trabajar rápido y sin errores", "expectation": "Atender sin ir y volver al almacén", "reality": "PC aislada, sin conexión con el almacén; trabajo repetido", "emotion": "Cansancio", "improvement": "Enlace estable tienda–almacén, sin doble digitación" }
+  ],
+  "survey": {
+    "sampleSize": 94, "satisfactionMean": 2.6, "noticedErrorsPercent": 43.6,
+    "questions": [
+      { "id": "P1", "question": "Tiempo de atención en tienda", "response": "Escala 1–5", "mean": 2.77, "favorablePercent": 24.5 },
+      { "id": "P2", "question": "Rapidez para confirmar el stock", "response": "Escala 1–5", "mean": 2.43, "favorablePercent": 17.0 },
+      { "id": "P3", "question": "Rapidez y claridad del comprobante", "response": "Escala 1–5", "mean": 2.71, "favorablePercent": 24.5 },
+      { "id": "P4", "question": "¿Notó errores en un precio o comprobante?", "response": "Sí / No", "mean": null, "favorablePercent": null },
+      { "id": "P5", "question": "¿Valoraría un sistema que confirme stock y emita el comprobante al instante?", "response": "Sí / Tal vez / No", "mean": null, "favorablePercent": null }
+    ],
+    "posInterest": [{ "label": "Sí", "percent": 83 }, { "label": "Tal vez", "percent": 14 }, { "label": "No", "percent": 3 }]
+  }
+}

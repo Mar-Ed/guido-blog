@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import FirstInterview from './components/FirstInterview';
 import ProjectAnalysis from './components/ProjectAnalysis';
+import ProjectDesignThinking from './components/ProjectDesignThinking';
 import ProjectSchedule from './components/ProjectSchedule';
 import ProjectGovernance from './components/ProjectGovernance';
 import PerformanceControl from './components/PerformanceControl';
@@ -246,6 +247,9 @@ export default function Home() {
             </button>
             <ul id="menu-analisis" hidden={!menuOpen.analisis} className="mt-1 ml-4 space-y-1 border-l border-slate-200 px-4">
               {[
+                ['design-thinking', 'Design Thinking'],
+                ['dt-prototipar', 'Prototipo POS y red'],
+                ['dt-evaluar', 'Encuesta de satisfacción'],
                 ['planes-gestion', 'Planes de gestión'],
                 ['arbol-problemas', 'Árbol de problemas'],
                 ['arbol-objetivos', 'Árbol de objetivos'],
@@ -600,8 +604,8 @@ export default function Home() {
                       <i className="fas fa-poll text-sm"></i>
                     </div>
                     <div>
-                      <p className="font-bold text-slate-800 text-xs">94 Encuestas Evaluadas</p>
-                      <p className="text-[11px] text-slate-500 mt-0.5">86% atención directa en tienda</p>
+                      <p className="font-bold text-slate-800 text-xs">94 respuestas simuladas</p>
+                      <a href="#dt-evaluar" className="mt-0.5 inline-flex min-h-11 items-center text-[11px] font-semibold text-blue-700 underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">Ver encuesta y resultados</a>
                     </div>
                   </div>
                 </div>
@@ -1127,6 +1131,10 @@ export default function Home() {
           </div>
 
           <FieldEvidence group="almacen" />
+
+          <hr className="border-slate-200" />
+
+          <ProjectDesignThinking />
 
           <hr className="border-slate-200" />
 
